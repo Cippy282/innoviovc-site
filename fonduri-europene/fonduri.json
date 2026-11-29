@@ -3,7 +3,7 @@
  "updated": "2026-11-28T07:43:10+02:00",
  "fetchedAt": "2026-11-28T07:43:10+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 417,
+ "count": 415,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel.",
  "calls": [
   {
@@ -1696,25 +1696,6 @@
    "fetchedAt": "2026-11-28T07:43:10+02:00"
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16242",
-   "title": "LLM-BRIDGE – Programul de Incubare a Incubatoarelor de Risc – Apel Deschis pentru Incubatoare – A doua Apel",
-   "program": "Programul Europa Digitală",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "28 septembrie 2026",
-   "openingDate": "2026-09-28T23:59+03:00",
-   "deadlineRaw": "28 noiembrie 2026 19:00",
-   "deadline": "2026-11-28T19:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "digital"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16242",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-11-28T07:43:10+02:00"
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16202",
    "title": "UPRAISE: Apel pentru Sprijin Financiar pentru Terțe Părți (FSTP) pentru Mobilitate Internațională, Tip de sprijin financiar: Studenți la Externe, Ciclul 1 – Anul universitar 2026/2027 – Universidad Rey Juan Carlos (URJC)",
    "program": "Programul Europa Digitală",
@@ -2611,26 +2592,6 @@
     "cercetare"
    ],
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16481",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-11-28T07:43:10+02:00"
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15882",
-   "title": "Misiune oceanică în mările slovene — Cerere de propuneri pentru acordarea de sprijin financiar către terți pentru implementarea de proiecte la scară mică în cadrul proiectului RISTANC",
-   "program": "Pilonul III – O Europă inovatoare",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "28 septembrie 2026",
-   "openingDate": "2026-09-28T23:59+03:00",
-   "deadlineRaw": "29 noiembrie 2026 01:59",
-   "deadline": "2026-11-29T01:59+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "energie",
-    "cercetare"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15882",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-11-28T07:43:10+02:00"
   },
