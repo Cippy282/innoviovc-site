@@ -3,7 +3,7 @@
  "updated": "2026-12-01T07:42:40+02:00",
  "fetchedAt": "2026-12-01T07:42:40+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 387,
+ "count": 384,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel.",
  "calls": [
   {
@@ -689,25 +689,6 @@
     "imm"
    ],
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prnv-2026-131-i-1-sprijin-pentru-dezvoltarea-de-tehnologii-strategice-pentru-europa-step/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-01T07:42:40+02:00"
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14881",
-   "title": "Grantul NCC-IS pentru securitate cibernetică (FSTP)",
-   "program": "Programul Europa Digitală",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "01 octombrie 2026",
-   "openingDate": "2026-10-01T23:59+03:00",
-   "deadlineRaw": "01 decembrie 2026 19:00",
-   "deadline": "2026-12-01T19:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "digital"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14881",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-01T07:42:40+02:00"
   },
@@ -1698,26 +1679,6 @@
    "fetchedAt": "2026-12-01T07:42:40+02:00"
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16221",
-   "title": "AI4CI – Scutiri de taxe pentru Universitatea Ulm",
-   "program": "Programul Europa Digitală",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "01 octombrie 2026",
-   "openingDate": "2026-10-01T23:59+03:00",
-   "deadlineRaw": "01 decembrie 2026 19:00",
-   "deadline": "2026-12-01T19:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "digital",
-    "educatie"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16221",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-01T07:42:40+02:00"
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15386",
    "title": "Sprijin financiar pentru participarea la activitățile educaționale extracurriculare ale programului de master AI SECRETT (prima ediție). Identificator apel: AI SECRETT-FSTP-CALL-01-2026.",
    "program": "Programul Europa Digitală",
@@ -2516,26 +2477,6 @@
     "cercetare"
    ],
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16241",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-01T07:42:40+02:00"
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16501",
-   "title": "Apel deschis pentru extinderea pieței IMM-urilor 2027",
-   "program": "Pilonul III – O Europă inovatoare",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "09 octombrie 2026",
-   "openingDate": "2026-10-09T23:59+03:00",
-   "deadlineRaw": "01 decembrie 2026 19:00",
-   "deadline": "2026-12-01T19:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "imm",
-    "cercetare"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16501",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-01T07:42:40+02:00"
   },
