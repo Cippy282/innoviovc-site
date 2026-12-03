@@ -3,7 +3,7 @@
  "updated": "2026-12-02T07:43:46+02:00",
  "fetchedAt": "2026-12-02T07:43:46+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 390,
+ "count": 385,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel.",
  "calls": [
   {
@@ -2594,27 +2594,6 @@
    "fetchedAt": "2026-12-02T07:43:46+02:00"
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16241",
-   "title": "NOSTRADAMUS – Apel deschis nr. 1: Finanțarea aplicațiilor digitale pentru o agricultură durabilă și eficientă",
-   "program": "Pilonul III – O Europă inovatoare",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "29 septembrie 2026",
-   "openingDate": "2026-09-29T23:59+03:00",
-   "deadlineRaw": "02 decembrie 2026 19:00",
-   "deadline": "2026-12-02T19:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "digital",
-    "energie",
-    "cercetare"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16241",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-02T07:43:46+02:00"
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16481",
    "title": "Primul apel deschis SoS2LearnDBS pentru agende de tranziție (OC-TAg1-SoS2LearnDBS-2026)",
    "program": "Pilonul III – O Europă inovatoare",
@@ -2766,25 +2745,6 @@
     "cercetare"
    ],
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-50",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-02T07:43:46+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/interventia-dr-12-investitii-in-consolidarea-exploatatiilor-tinerilor-fermieri-instalati-si-a-fermierilor-cu-varsta-de-pana-la-45-de-ani",
-   "title": "Intervenția DR-12 „Investiții în consolidarea exploatațiilor tinerilor fermieri instalați și a fermierilor cu vârsta de până la 45 de ani”",
-   "program": "Planul Național Strategic PAC 2023 - 2027",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "06 octombrie 2026",
-   "openingDate": "2026-10-06T23:59+03:00",
-   "deadlineRaw": "02 decembrie 2026 16:00",
-   "deadline": "2026-12-02T16:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "altele"
-   ],
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/interventia-dr-12-investitii-in-consolidarea-exploatatiilor-tinerilor-fermieri-instalati-si-a-fermierilor-cu-varsta-de-pana-la-45-de-ani/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-02T07:43:46+02:00"
   },
@@ -3561,25 +3521,6 @@
    "fetchedAt": "2026-12-02T07:43:46+02:00"
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661",
-   "title": "ForestPathways – Construirea de cunoștințe și soluții pentru păduri reziliente și viitoruri durabile bazate pe păduri",
-   "program": "Pilonul III – O Europă inovatoare",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "15 septembrie 2026",
-   "openingDate": "2026-09-15T23:59+03:00",
-   "deadlineRaw": "02 decembrie 2026 13:00",
-   "deadline": "2026-12-02T13:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "cercetare"
-   ],
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-02T07:43:46+02:00"
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13903",
    "title": "Granturile WoodStock vor sprijini soluții de construcții din lemn inteligente din punct de vedere climatic",
    "program": "Pilonul III – O Europă inovatoare",
@@ -4088,26 +4029,6 @@
    "fetchedAt": "2026-12-02T07:43:46+02:00"
   },
   {
-   "id": "https://oportunitati-ue.gov.ro/apel/fm-program-cheie-3-apel-sprijinirea-investitiilor-in-solutii-digitale-integrate-pentru-masurarea-inteligenta-a-datelor-din-sistemul-energetic-precum-si-pentru-procesarea-analiza-si-mode",
-   "title": "FM – Program Cheie 3 – Apel „Sprijinirea investițiilor în soluții digitale integrate pentru măsurarea inteligentă a datelor din sistemul energetic, precum și pentru procesarea, analiza și modelarea acestora, în vederea creșterii eficienței energetice, reducerii consumului și pierderilor în rețele”",
-   "program": "Fondul pentru modernizare",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "03 august 2026",
-   "openingDate": "2026-08-03T23:59+03:00",
-   "deadlineRaw": "02 decembrie 2026 17:00",
-   "deadline": "2026-12-02T17:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "digital",
-    "energie"
-   ],
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/fm-program-cheie-3-apel-sprijinirea-investitiilor-in-solutii-digitale-integrate-pentru-masurarea-inteligenta-a-datelor-din-sistemul-energetic-precum-si-pentru-procesarea-analiza-si-mode/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-02T07:43:46+02:00"
-  },
-  {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-comunitatii-prin-infrastructuri-socio-culturale-si-educative-dedicate-incluziunii-sociale-ptj-prioritatea-3-dolj",
    "title": "Ghidul Solicitantului ,,Sprijinirea comunității prin infrastructuri socio-culturale și educative dedicate incluziunii sociale” – PTJ Prioritatea 3 Dolj",
    "program": "Programul Dezvoltare Durabilă și Tranziție Justă",
@@ -4303,26 +4224,6 @@
     "cercetare"
    ],
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14943",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-02T07:43:46+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/actiunea-3-3-investitii-in-infrastructura-verde-si-albastra-in-mediul-urban-regional-municipii",
-   "title": "Acțiunea 3.3 – Investiții în infrastructură verde și albastră în mediul urban regional – municipii",
-   "program": "Programul Regional Centru",
-   "type": "",
-   "status": "Activ",
-   "openingDateRaw": "30 iulie 2026",
-   "openingDate": "2026-07-30T23:59+03:00",
-   "deadlineRaw": "02 decembrie 2026 10:00",
-   "deadline": "2026-12-02T10:00+02:00",
-   "timezone": "Europe/Bucharest",
-   "budgetRaw": "",
-   "categories": [
-    "energie",
-    "public"
-   ],
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/actiunea-3-3-investitii-in-infrastructura-verde-si-albastra-in-mediul-urban-regional-municipii/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-02T07:43:46+02:00"
   },
