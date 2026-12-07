@@ -8,7 +8,7 @@ Rulează zilnic, automat, prin .github/workflows/fonduri.yml (independent de Cla
 
 Test local:  python robot/fonduri_robot.py --seed robot/seed.json
              python robot/fonduri_robot.py --source-file pagina.html --dry-run
-Variabile de mediu: SITE_EMAIL (adresa pentru „Aplică acum”).
+Variabile de mediu: SITE_EMAIL (adresa pentru „Solicită consultanță”).
 """
 import argparse, html, json, os, re, sys, time, datetime, urllib.request, urllib.parse
 from html.parser import HTMLParser
@@ -131,8 +131,65 @@ RULES = {
 }
 def categorize(c):
     t = " " + (c["title"] + " " + c["program"] + " " + c["type"]).lower().replace("o europă inovatoare", "orizont").replace("o europa inovatoare", "orizont") + " "
-    cats = [k for k, words in RULES.items() if any(w in t for w in words)]
-    return cats or ["altele"]
+    cats = {k for k, words in RULES.items() if any(w in t for w in words)} | official_cats(c)
+    return sorted(cats) or ["altele"]
+# ---------- clasificare din câmpurile OFICIALE ale fișei (Beneficiari eligibili, Domenii, Zone) ----------
+# Nu deducem eligibilitatea din cuvinte găsite în descriere: folosim doar câmpurile structurate ale portalului.
+BEN_RULES = {  # tip beneficiar -> fragmente din valorile câmpului „Beneficiari eligibili”
+ "public": ["autoritate publică", "autoritate publica", "uat", "instituții publice", "institutii publice", "instituţia prefectului", "consiliul județean",
+            "consiliul judetean", "minister", "agenți", "agenţia", "agenția", "agentia", "direcţia generală", "direcția generală", "direcția națională",
+            "inspectorat", "primări", "organisme de drept public", "administra", "curtea de conturi", "serviciul de telecomunica", "romsilva",
+            "asociaţii de dezvoltare intercomunitară", "organisme intermediare", "am ", "entități publice", "unități sanitare publice", "spitalul"],
+ "imm": ["imm", "microîntreprinder", "întreprinderi mici", "intreprinderi mici", "start-up", "spin-off", "întreprinderi nou", "întreprinderi individuale",
+         "pfa", "persoana fizică autorizată", "companii", "horeca", "întreprinderi cu activitatea", "întreprinderi mari", "societate cooperativă", "cooperativa agricolă", "societate agricolă", "ferme", "apicultori"],
+ "ong": ["ong", "asociații și organizații", "organizație non-guvernamentală", "asociaţii profesionale", "organizaţie patronală", "organizaţii sindicale", "unitate de cult", "furnizori de servicii sociale"],
+ "cercetare": ["cercetare", "cercetători", "academia română", "universitar", "institut național de cercetare"],
+ "educatie": ["învățământ", "invatamant", "inspectorat școlar", "casele corpului didactic", "centre de formare", "centrul judeţean de resurse"],
+}
+BEN2CAT = {"public": "public", "imm": "imm", "cercetare": "cercetare", "educatie": "educatie", "ong": "social"}
+DOM2CAT = {"infrastructură": "public", "administrație publică": "public", "dezvoltare urbană": "public", "transport": "public", "afaceri interne": "public",
+           "cercetare": "cercetare", "inovare": "cercetare", "social": "social", "ocupare": "social", "mediu": "energie", "energie": "energie",
+           "eficiență energetică": "energie", "antreprenoriat": "imm", "competitivitate": "imm", "comerț": "imm", "turism": "imm", "industrie": "imm",
+           "educație": "educatie", "formare profesională": "educatie", "sănătate": "sanatate", "digitalizare": "digital", "agricultură": "energie", "dezvoltare rurala": "public"}
+REGIONS = {"bi": "București-Ilfov", "centru": "Centru", "ne": "Nord-Est", "nv": "Nord-Vest", "sm": "Sud-Muntenia", "se": "Sud-Est", "svo": "Sud-Vest Oltenia",
+           "vest": "Vest", "national": "Acoperire națională", "transfrontalier": "Transfrontalier", "ue": "UE – gestionat de Comisia Europeană"}
+_JUD = {"bi": ["bucurești", "ilfov"], "centru": ["alba", "brașov", "covasna", "harghita", "mureș", "sibiu", "făgăraș", "moții"],
+        "ne": ["bacău", "botoșani", "iași", "neamț", "suceava", "vaslui"], "nv": ["bihor", "bistrița", "cluj", "maramureș", "satu mare", "sălaj"],
+        "sm": ["argeș", "călărași", "dâmbovița", "giurgiu", "ialomița", "prahova", "teleorman", "muntenia"], "se": ["brăila", "buzău", "constanța", "galați", "tulcea", "vrancea"],
+        "svo": ["dolj", "gorj", "mehedinți", "olt", "vâlcea", "oltenia"], "vest": ["arad", "caraș", "hunedoara", "timiș", "deva", "reșița", "valea jiului"]}
+def regions_for(c):
+    if "oportunitati-ue.gov.ro" not in c.get("url", ""): return ["ue"]
+    d = c.get("details") or {}
+    txt = " | ".join(d.get("zones", [])).lower()
+    prog = (c.get("program", "") + " " + d.get("programs", "")).lower()
+    out = []
+    if "națională" in txt or "nationala" in txt: out.append("national")
+    if "transfrontalier" in txt: out.append("transfrontalier")
+    for k, words in _JUD.items():
+        if any(w in txt for w in words) or ("regiunea " + REGIONS[k].lower().replace("sud-muntenia", "sud – muntenia")) in txt: out.append(k)
+    if not out and "regional" in prog:
+        for k, words in _JUD.items():
+            if REGIONS[k].lower().replace("-", " ") in prog.replace("-", " ") or any(w in prog for w in words if len(w) > 5): out.append(k)
+    return sorted(set(out))
+def beneficiary_types(c):
+    vals = [v.lower() for v in (c.get("details") or {}).get("beneficiaries", [])]
+    return sorted({k for k, frags in BEN_RULES.items() if any(f in v for v in vals for f in frags)})
+def official_cats(c):
+    d = c.get("details") or {}
+    cats = {BEN2CAT[b] for b in beneficiary_types(c) if b in BEN2CAT}
+    cats |= {DOM2CAT[x.lower()] for x in d.get("domains", []) if x.lower() in DOM2CAT}
+    return cats
+def call_code(c):
+    """Cod oficial: id-ul topicului pentru apelurile Comisiei; altfel prefixul codificat din titlu (ex. PRNV/2026/131.I/1). Fără ghicit."""
+    u = c.get("url", "")
+    m = re.search(r"/topic-details/([A-Za-z0-9._-]+)", u)
+    if m: return m.group(1).upper()
+    head = re.split(r"\s[–-]\s", c.get("title", ""), maxsplit=1)[0].strip().rstrip("/").strip()
+    if "/" in head and re.search(r"\d", head) and len(head) <= 48 and re.match(r"^[A-Z]", head): return head
+    return ""
+def date_precision(raw): return "minut" if re.search(r"\d{1,2}:\d{2}", raw or "") else ("zi" if raw else "necunoscută")
+def norm_title(t): return re.sub(r"[^a-z0-9ăâîșțşţ]+", " ", (t or "").lower()).strip()
+
 def tag_for(c):
     p = c["program"]; parts = p.split(" / ")
     if "Regional" in p: return cut(parts[-1], 34)
@@ -146,6 +203,7 @@ def card(c, teaser=False):
     days = int((c["deadline_ts"] - time.time()) // 86400) if c["deadline_ts"] else None
     urgent = days is not None and days <= 14
     tag = ("Termen: " + ("azi" if days <= 0 else "mâine" if days == 1 else f"{days} zile")) if urgent else tag_for(c)
+    if c.get("upcoming"): tag = "Se deschide: " + cut(c.get("opened", ""), 24); urgent = False
     msg = f"Bună ziua, doresc o ofertă de consultanță pentru apelul „{cut(title, 120)}” {c['url']}"
     q = urllib.parse.quote
     mailto = f"mailto:{E}"            # JS deschide formularul cu apelul pre-completat (titlu + link oficial)
@@ -153,14 +211,21 @@ def card(c, teaser=False):
     dl = ""
     if c["program"]: dl += f"<dt>Program</dt><dd>{h(cut(c['program'], 90))}</dd>"
     if c["opened"]: dl += f"<dt>Data deschiderii</dt><dd>{h(c['opened'])}</dd>"
-    if c["deadline"]: dl += f"<dt>Termen limită depunere</dt><dd>{h(c['deadline'])}</dd>"
-    else: dl += "<dt>Termen limită depunere</dt><dd>nespecificat pe sursă – verificați ghidul oficial</dd>"
-    if c["budget"]: dl += f"<dt>Buget</dt><dd>{h(c['budget'])}</dd>"
+    if c["deadline"]: dl += f"<dt>Termen limită depunere</dt><dd>{h(c['deadline'])}{' <small>(doar data, fără oră)</small>' if c.get('dl_prec') == 'zi' else ''}</dd>"
+    else: dl += "<dt>Termen limită depunere</dt><dd>nespecificat pe sursă – de verificat în ghidul oficial</dd>"
+    det = c.get("details") or {}
+    if c.get("code"): dl += f"<dt>Cod apel</dt><dd>{h(c['code'])}</dd>"
+    if det.get("beneficiaries"): dl += f"<dt>Beneficiari eligibili</dt><dd>{h(cut(', '.join(det['beneficiaries']), 140))}</dd>"
+    if c.get("reg") and c["reg"] != ["ue"]: dl += f"<dt>Zonă</dt><dd>{h(cut(', '.join(REGIONS[r] for r in c['reg']), 90))}</dd>"
+    if det.get("budgetEU"): dl += f"<dt>Buget total apel (UE)</dt><dd>{h(det['budgetEU'])}</dd>"
+    elif c["budget"]: dl += f"<dt>Buget total apel (național)</dt><dd>{h(c['budget'])}</dd>"
     src = "Detalii oficiale" if c["domestic"] else "Portal Comisia Europeană"
     hl = "h3" if teaser else "h2"
-    return (f'<article class="call" data-cat="{h(" ".join(c["cats"]))}" data-dl="{int(c["deadline_ts"]) if c["deadline_ts"] else ""}" data-op="{int(c["opened_ts"]) if c["opened_ts"] else ""}"><span class="tag{" urgent" if urgent else ""}">{h(tag)}</span>'
+    notes = f'<p class="verif">{h(c.get("verify", ""))}</p>' if c.get("verify") else ""
+    if c.get("conflict"): notes += f'<p class="verif warn">Atenție: pe portal există altă fișă cu același titlu și termen diferit ({h(", ".join(c["conflict"]))}). Verificați ghidul oficial.</p>'
+    return (f'<article class="call" data-cat="{h(" ".join(c["cats"]))}" data-ben="{h(" ".join(c.get("ben", [])))}" data-reg="{h(" ".join(c.get("reg", [])))}" data-dl="{int(c["deadline_ts"]) if c["deadline_ts"] else ""}" data-op="{int(c["opened_ts"]) if c["opened_ts"] else ""}"><span class="tag{" urgent" if urgent else ""}">{h(tag)}</span>'
             f'<{hl} class="call-t"><a href="{h(c["url"])}" target="_blank" rel="noopener nofollow">{h(title)}</a></{hl}>'
-            f'<dl>{dl}</dl><div class="actions"><a class="btn btn-primary btn-sm" href="{h(mailto)}" data-apply data-call="{h(title)}">Aplică acum</a>'
+            f'<dl>{dl}</dl>{notes}<div class="actions"><a class="btn btn-primary btn-sm" href="{h(mailto)}" data-apply data-call="{h(title)}">Solicită consultanță</a>'
             f'<a class="btn btn-wa btn-sm" href="{h(wa)}" data-wa-call target="_blank" rel="noopener" aria-label="Cere ofertă pe WhatsApp pentru acest apel">WhatsApp</a>'
             f'<a class="src" href="{h(c["url"])}" target="_blank" rel="noopener nofollow">{src} ↗</a></div></article>')
 
@@ -169,7 +234,7 @@ def write(path, data):
     tmp = p + ".tmp"; open(tmp, "w", encoding="utf-8").write(data); os.replace(tmp, p)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--seed"); ap.add_argument("--source-file"); ap.add_argument("--dry-run", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("--seed"); ap.add_argument("--source-file"); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     fetched_at = None
     if a.seed:
@@ -214,7 +279,27 @@ def main():
         c["deadline_ts"] = dl; c["opened_ts"] = ro_date(c["opened"]) if c.get("opened") else None
         c["cats"] = categorize(c); c["domestic"] = "oportunitati-ue.gov.ro" in c["url"]
         c["id"] = k
+        c["ben"], c["reg"], c["code"] = beneficiary_types(c), regions_for(c), call_code(c)
+        c["dl_prec"], c["op_prec"] = date_precision(c.get("deadline")), date_precision(c.get("opened"))
+        c["upcoming"] = bool(c["opened_ts"] and c["opened_ts"] > now)
+        if not c.get("deadline"): c["verify"] = "Status preluat de la sursă; termen lipsă – de verificat."
+        elif not c["domestic"]: c["verify"] = "Date preluate din lista portalului (apel gestionat de Comisia Europeană)."
+        elif c.get("details"): c["verify"] = "Date confirmate din fișa oficială a apelului."
+        else: c["verify"] = "Date preluate din lista portalului."
         calls.append(c)
+    # titluri identice cu termene diferite: NU unim fișele, le semnalăm (sursele rămân separate)
+    groups = {}
+    for c in calls: groups.setdefault(norm_title(c["title"]), []).append(c)
+    for g in groups.values():
+        if len(g) > 1 and len({x.get("deadline", "") for x in g}) > 1:
+            for c in g: c["conflict"] = sorted({x.get("deadline") or "fără termen" for x in g if x is not c})
+    # protecție la scăderi neobișnuite de volum: păstrăm ultimul set valid
+    try:
+        prev = json.load(open(os.path.join(ROOT, "fonduri-europene", "fonduri.json"), encoding="utf-8")).get("count", 0)
+    except (OSError, ValueError):
+        prev = 0
+    if prev and len(calls) < 0.5 * prev and not getattr(a, "force", False):
+        log(f"ALERTĂ: volum neobișnuit ({len(calls)} față de {prev} publicate anterior) – păstrez ultimul set valid."); return 0
     if len(calls) < CFG["min_items"]:
         log(f"Prea puține apeluri valide ({len(calls)}) – păstrez pagina existentă."); return 0
 
@@ -232,12 +317,16 @@ def main():
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": cut(c["title"], 150), "url": c["url"]} for i, c in enumerate(calls[:100])]}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": S + "/"},
             {"@type": "ListItem", "position": 2, "name": "Fonduri europene active", "item": S + "/fonduri-europene/"}]}]}
+    nodl = sum(1 for c in calls if not c.get("deadline")); nconf = sum(1 for c in calls if c.get("conflict")); nup = sum(1 for c in calls if c.get("upcoming"))
+    datanote = (f"Status preluat de la sursă (oportunitati-ue.gov.ro). {nodl} apeluri fără termen în sursă (de verificat)"
+                + (f", {nconf} fișe cu titlu identic și termene diferite (semnalate)" if nconf else "") + (f", {nup} care urmează să se deschidă" if nup else "")
+                + ". Bugetul afișat este bugetul total al apelului, nu finanțarea maximă per proiect.")
     tpl = open(os.path.join(ROOT, "robot", "template-fonduri.html"), encoding="utf-8").read()
-    page = (tpl.replace("{{COUNT}}", str(len(calls))).replace("{{UPDATED}}", h(updated)).replace("{{UPDATED_ISO}}", iso_now)
+    page = (tpl.replace("{{COUNT}}", str(len(calls))).replace("{{UPDATED}}", h(updated)).replace("{{UPDATED_ISO}}", iso_now).replace("{{DATANOTE}}", h(datanote))
                .replace("{{JSONLD}}", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026") + "</script>")
                .replace("{{CARDS}}", "\n".join(card(c) for c in calls)))
 
-    def score(c): return ((3 if c["domestic"] else 0) + (2 if set(c["cats"]) & {"imm","digital","energie","sanatate","educatie"} else 0) + (1 if c["budget"] else 0), c["opened_ts"] or 0)
+    def score(c): return ((0 if c.get("upcoming") or c.get("conflict") or not c.get("deadline") else 1), (3 if c["domestic"] else 0) + (2 if set(c["cats"]) & {"imm","digital","energie","sanatate","educatie"} else 0) + (1 if c["budget"] else 0), c["opened_ts"] or 0)
     top = sorted(calls, key=score, reverse=True)[:CFG["teaser_count"]]
     # termenele din următoarele 10 zile: JS scade din total apelurile care expiră până la următoarea regenerare
     soon = ",".join(str(int(c["deadline_ts"])) for c in calls if c["deadline_ts"] and c["deadline_ts"] < time.time() + 10 * 86400)
@@ -246,12 +335,24 @@ def main():
     if a.dry_run: print(teaser[:2000]); return 0
 
     write("fonduri-europene/index.html", page)
-    norm = [{"id": c["id"], "title": c["title"], "program": c.get("program", ""), "type": c.get("type", ""), "status": c.get("status", ""),
-             "openingDateRaw": c.get("opened", ""), "openingDate": iso(c["opened_ts"]), "deadlineRaw": c.get("deadline", ""), "deadline": iso(c["deadline_ts"]),
-             "timezone": "Europe/Bucharest", "budgetRaw": c.get("budget", ""), "categories": c["cats"], "officialUrl": c["url"],
-             "source": "oportunitati-ue.gov.ro", "fetchedAt": iso_now} for c in calls]
-    write("fonduri-europene/fonduri.json", json.dumps({"schema": 2, "updated": iso_now, "fetchedAt": iso_now, "source": CFG["source_list"].format(1), "count": len(calls),
-                                                      "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel.", "calls": norm}, ensure_ascii=False, indent=1))
+    norm = []
+    for c in calls:
+        det = c.get("details") or {}
+        norm.append({"id": c["id"], "code": c.get("code") or None, "title": c["title"], "program": c.get("program", ""), "programDetail": det.get("programs") or None,
+             "callType": det.get("callType") or None, "status": c.get("status", ""), "statusSource": "lista oportunitati-ue.gov.ro",
+             "verification": c.get("verify"), "beneficiaries": det.get("beneficiaries", []), "beneficiaryTypes": c.get("ben", []),
+             "domains": det.get("domains", []), "zones": det.get("zones", []), "regions": c.get("reg", []), "categories": c["cats"],
+             "openingDateRaw": c.get("opened", ""), "openingDate": iso(c["opened_ts"]), "openingPrecision": c.get("op_prec"), "upcoming": c.get("upcoming", False),
+             "deadlineRaw": c.get("deadline", ""), "deadline": iso(c["deadline_ts"]), "deadlinePrecision": c.get("dl_prec"),
+             "deadlineSource": c.get("deadlineSource") or ("lista portalului" if c.get("deadline") else None),
+             "timezone": "Europe/Bucharest (ora afișată de portal)", "conflictWith": c.get("conflict") or [],
+             "budgetCallEU": det.get("budgetEU") or None, "budgetCallNational": c.get("budget") or None,
+             "maxGrantPerProject": None, "officialUrl": c["url"], "source": "oportunitati-ue.gov.ro" if c["domestic"] else "ec.europa.eu (via oportunitati-ue.gov.ro)",
+             "fetchedAt": iso_now, "verifiedAt": iso_now if det else None})
+    write("fonduri-europene/fonduri.json", json.dumps({"schema": 3, "updated": iso_now, "fetchedAt": iso_now, "source": CFG["source_list"].format(1), "count": len(calls),
+          "withoutDeadline": sum(1 for c in calls if not c.get("deadline")), "conflicts": sum(1 for c in calls if c.get("conflict")),
+          "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
+          "calls": norm}, ensure_ascii=False, indent=1))
     idx = os.path.join(ROOT, "index.html")
     s = open(idx, encoding="utf-8").read()
     s2, n = re.subn(r"<!--FONDURI-START-->.*?<!--FONDURI-END-->", lambda m: "<!--FONDURI-START-->\n" + teaser + "\n<!--FONDURI-END-->", s, count=1, flags=re.S)

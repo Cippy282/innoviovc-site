@@ -101,5 +101,68 @@ class EndToEnd(unittest.TestCase):
         self.assertNotIn("<script>alert(1)</script>", html)
         self.assertIn("„ăîșț”", html)
 
+class DataModel(unittest.TestCase):
+    """F02/D01 – clasificare din câmpuri oficiale, conflicte, date lipsă, indisponibilitate, volum."""
+    def setUp(self):
+        self.e2e = EndToEnd(); self.e2e.setUp()
+    def tearDown(self): self.e2e.tearDown()
+    def data(self): return json.load(open(os.path.join(self.e2e.tmp, "fonduri-europene", "fonduri.json"), encoding="utf-8"))
+
+    def test_official_beneficiaries_add_public_without_removing_energy(self):
+        it = [item(i) for i in range(9)]
+        it.append(item(60, title="Sprijin pentru eficiență energetică – patrimoniu cultural rural", program="Programe Regionale",
+                       details={"beneficiaries": ["Autoritate publică locală", "UAT rural"], "domains": ["Dezvoltare urbană"], "zones": ["Dolj", "Gorj"]}))
+        self.e2e.run_seed(it)
+        c = [x for x in self.data()["calls"] if "test-60" in x["id"]][0]
+        self.assertIn("public", c["categories"]); self.assertIn("energie", c["categories"])
+        self.assertEqual(c["beneficiaryTypes"], ["public"]); self.assertEqual(c["regions"], ["svo"])
+        self.assertEqual(c["verification"], "Date confirmate din fișa oficială a apelului.")
+
+    def test_no_eligibility_inferred_from_description_words(self):
+        # cuvântul „autorități” într-o descriere NU este un câmp oficial de beneficiari
+        it = [item(i) for i in range(9)] + [item(61, title="Digitalizare IMM", details={"objective": "colaborare cu autorități publice"})]
+        self.e2e.run_seed(it)
+        c = [x for x in self.data()["calls"] if "test-61" in x["id"]][0]
+        self.assertEqual(c["beneficiaryTypes"], [])
+
+    def test_identical_titles_with_different_deadlines_are_flagged_not_merged(self):
+        a = item(70, title="ȘCOLI PENTRU VIITOR – ITI VALEA JIULUI", deadline="29 ianuarie 2099 00:00")
+        b = item(71, title="Școli pentru viitor – ITI Valea Jiului", deadline="29 ianuarie 2099 16:00")
+        self.e2e.run_seed([item(i) for i in range(9)] + [a, b])
+        d = self.data(); vj = [x for x in d["calls"] if "test-70" in x["id"] or "test-71" in x["id"]]
+        self.assertEqual(len(vj), 2, "fișele nu trebuie unite după titlu")
+        self.assertTrue(all(x["conflictWith"] for x in vj)); self.assertEqual(d["conflicts"], 2)
+        html = open(self.e2e.page, encoding="utf-8").read()
+        self.assertIn("altă fișă cu același titlu și termen diferit", html)
+
+    def test_missing_deadline_is_unknown_not_expired_nor_open(self):
+        self.e2e.run_seed([item(i) for i in range(9)] + [item(72, deadline="")])
+        c = [x for x in self.data()["calls"] if "test-72" in x["id"]][0]
+        self.assertIsNone(c["deadline"]); self.assertEqual(c["deadlinePrecision"], "necunoscută")
+        self.assertIn("de verificat", c["verification"])
+
+    def test_date_only_precision_is_marked(self):
+        self.e2e.run_seed([item(i) for i in range(9)] + [item(73, deadline="15 martie 2099")])
+        c = [x for x in self.data()["calls"] if "test-73" in x["id"]][0]
+        self.assertEqual(c["deadlinePrecision"], "zi")
+        self.assertIn("(doar data, fără oră)", open(self.e2e.page, encoding="utf-8").read())
+
+    def test_unusual_volume_drop_keeps_last_known_good(self):
+        self.e2e.run_seed([item(i) for i in range(40)])
+        good = open(self.e2e.page, encoding="utf-8").read(); stamp = self.data()["fetchedAt"]
+        self.e2e.run_seed({"fetchedAt": "2099-01-01T00:00:00+00:00", "calls": [item(i) for i in range(10)]})
+        self.assertEqual(open(self.e2e.page, encoding="utf-8").read(), good, "pagina validă trebuie păstrată")
+        self.assertEqual(self.data()["fetchedAt"], stamp, "timestampul de succes nu se actualizează la o încercare respinsă")
+
+    def test_source_outage_does_not_touch_timestamp(self):
+        self.e2e.run_seed([item(i) for i in range(12)]); stamp = self.data()["fetchedAt"]
+        self.e2e.run_seed({"fetchedAt": "2099-01-01T00:00:00+00:00", "calls": []})
+        self.assertEqual(self.data()["fetchedAt"], stamp)
+
+    def test_call_code_extraction(self):
+        self.assertEqual(robot.call_code({"title": "PRNV/2026/131.I/1 – Sprijin STEP", "url": "https://oportunitati-ue.gov.ro/apel/x/"}), "PRNV/2026/131.I/1")
+        self.assertEqual(robot.call_code({"title": "Rețele doctorale", "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2026-dn-01"}), "HORIZON-MSCA-2026-DN-01")
+        self.assertEqual(robot.call_code({"title": "Sprijin pentru familii monoparentale", "url": "https://oportunitati-ue.gov.ro/apel/y/"}), "")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
