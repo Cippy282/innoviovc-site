@@ -25,8 +25,17 @@
 
   // mobile nav
   var t=$('.nav-toggle'), n=$('.nav');
-  if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
-    $$('.nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open')})})}
+  if(t&&n){
+    // F05: o singură funcție de închidere, care sincronizează clasa vizuală și aria-expanded pe toate traseele
+    var setMenu=function(open,returnFocus){n.classList.toggle('open',open);t.setAttribute('aria-expanded',open?'true':'false');if(!open&&returnFocus)t.focus()};
+    if(n.id)t.setAttribute('aria-controls',n.id);
+    t.setAttribute('aria-expanded','false');
+    t.addEventListener('click',function(){setMenu(!n.classList.contains('open'))});
+    $$('.nav a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){setMenu(false,true)}});
+    document.addEventListener('click',function(e){if(n.classList.contains('open')&&!n.contains(e.target)&&!t.contains(e.target))setMenu(false)});
+    if(window.matchMedia){var mq=window.matchMedia('(min-width:1101px)');var onMq=function(){if(mq.matches)setMenu(false)};mq.addEventListener?mq.addEventListener('change',onMq):mq.addListener(onMq)}
+  }
   $$('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});
 
   function buildMsg(d){
@@ -75,7 +84,9 @@
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){prompt('',txt)})}else{prompt('',txt)}
     });
   }
-  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, PHONE_RE=/^[+()\d\s.\-\/]{6,20}$/, lastSend=0;
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, lastSend=0;
+  // F03: telefon plauzibil = doar cifre, spații, . - / ( ) și cel mult un „+” la început; 7–15 cifre (E.164), după eliminarea separatorilor
+  function validPhone(v){v=(v||'').trim();if(!/^\+?[\d\s.\-\/()]+$/.test(v))return false;var dg=v.replace(/\D/g,'');if(/^00/.test(dg))dg=dg.slice(2);return dg.length>=7&&dg.length<=15}
   var E={ro:{name:'Introduceți numele.',contact:'Introduceți un telefon sau un email.',email:'Adresa de email nu este validă.',phone:'Numărul de telefon nu este valid.',wait:'Mesajul a fost deja trimis. Așteptați câteva secunde.'},
          en:{name:'Please enter your name.',contact:'Please enter a phone number or an email.',email:'The email address is not valid.',phone:'The phone number is not valid.',wait:'Message already sent. Please wait a few seconds.'},
          zh:{name:'请填写姓名。',contact:'请填写电话或电子邮件。',email:'电子邮件地址无效。',phone:'电话号码无效。',wait:'消息已发送，请稍候。'}}[LANG]||null;
@@ -88,17 +99,18 @@
     if(!d.name||d.name.length<2)e('name',E.name);
     if(!d.phone&&!d.email)e('phone',E.contact);
     if(d.email&&!EMAIL_RE.test(d.email))e('email',E.email);
-    if(d.phone&&!PHONE_RE.test(d.phone))e('phone',E.phone);
+    if(d.phone&&!validPhone(d.phone))e('phone',E.phone);
     if(first)first.focus();return errs}
   function send(form,d,btn,map){
     var box=statusBox(form);
     if(d.honey){box.className='send-status ok';box.innerHTML='<p>'+T.ok+'</p>';return}  // bot trap: silently drop
+    if(form._busy)return;  // dublă apăsare sau Enter cât timp cererea e în curs
     var errs=validate(form,d,map);
     if(errs.length){box.className='send-status warn';box.innerHTML='<p>'+errs.join(' ')+'</p>';return}
     if(Date.now()-lastSend<20000){box.className='send-status warn';box.innerHTML='<p>'+E.wait+'</p>';return}
     d={name:d.name.slice(0,120),company:(d.company||'').slice(0,160),phone:(d.phone||'').slice(0,40),email:(d.email||'').slice(0,160),topic:(d.topic||'').slice(0,120),msg:(d.msg||'').slice(0,3000),call:(d.call||'').slice(0,300),url:(d.url||'').slice(0,500)};
     var old=btn?btn.innerHTML:'';
-    if(btn){btn.disabled=true;btn.textContent=T.sending}
+    form._busy=true; if(btn){btn.disabled=true;btn.textContent=T.sending}
     box.className='send-status';box.innerHTML='';
     var payload={access_key:W3F_KEY,subject:subj(d),from_name:'innoviovc.com – '+d.name,botcheck:false,Nume:d.name,Telefon:d.phone||'',Email:d.email||'',Companie:d.company||'',Domeniu:d.topic||'',Apel:d.call||'',Link:d.url||'',Mesaj:d.msg||'',Pagina:location.origin+location.pathname,Limba:LANG};
     if(d.email)payload.replyto=d.email;
@@ -106,12 +118,12 @@
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload),signal:ctrl?ctrl.signal:undefined})
       .then(function(r){return r.json().catch(function(){return {}}).then(function(j){return {ok:r.ok,j:j}})})
       .then(function(res){
-        clearTimeout(tm); if(btn){btn.disabled=false;btn.innerHTML=old}
+        clearTimeout(tm); form._busy=false; if(btn){btn.disabled=false;btn.innerHTML=old}
         var good=res.ok&&(res.j.success===true||res.j.success==='true');
-        if(good){lastSend=Date.now();box.className='send-status ok';box.innerHTML='<p>'+T.ok+'</p>';$$('input,textarea',form).forEach(function(i){if(i.type!=='hidden')i.value=''})}
+        if(good){lastSend=Date.now();box.className='send-status ok';box.innerHTML='<p>'+T.ok+'</p>';$$('input,textarea',form).forEach(function(i){if(i.type!=='hidden'&&i.type!=='checkbox')i.value=''})}
         else showFallback(box,d);
       })
-      .catch(function(){clearTimeout(tm);if(btn){btn.disabled=false;btn.innerHTML=old}showFallback(box,d)});
+      .catch(function(){clearTimeout(tm);form._busy=false;if(btn){btn.disabled=false;btn.innerHTML=old}showFallback(box,d)});
   }
 
   // ---- modal (apply / generic email): accessible dialog ----
@@ -133,8 +145,10 @@
       var st=$('.send-status',modal); if(st){st.className='send-status';st.innerHTML=''}
       clearErr(mform);
       modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+      $$('body > *').forEach(function(el){if(el!==modal&&!el.contains(modal)&&el.tagName!=='SCRIPT'){el.setAttribute('data-was-inert',el.inert?'1':'');el.inert=true}});
       var f=$('input[name=a_name]',modal);f&&f.focus()}
     function closeM(){if(!modal.classList.contains('open'))return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';
+      $$('[data-was-inert]').forEach(function(el){el.inert=el.getAttribute('data-was-inert')==='1';el.removeAttribute('data-was-inert')});
       if(lastFocus&&lastFocus.focus)lastFocus.focus()}
     document.addEventListener('click',function(e){
       var b=e.target.closest('[data-apply]');
@@ -193,7 +207,7 @@
     var q=$('#call-search'), active='all', cards=$$('.call',list), cnt=$('#call-count');
     function norm(x){return (x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ş/g,'s').replace(/ţ/g,'t')}
     cards.forEach(function(c,i){c._t=norm(c.textContent);c._i=i;c._dl=+c.getAttribute('data-dl')||0;c._op=+c.getAttribute('data-op')||0});
-    var sortSel=$('#call-sort');
+    var sortSel=$('#call-sort'); var fBen=$('#f-ben'), fReg=$('#f-reg');
     function sortCards(mode){var a=cards.slice();
       a.sort(function(x,y){
         if(mode==='dl-asc'||mode==='dl-desc'){if(!x._dl&&!y._dl)return x._i-y._i;if(!x._dl)return 1;if(!y._dl)return -1;return mode==='dl-asc'?x._dl-y._dl:y._dl-x._dl}
@@ -203,7 +217,6 @@
     var empty=document.createElement('div');empty.className='calls-empty';empty.hidden=true;empty.setAttribute('role','status');
     empty.innerHTML='<p>'+(RO?'Niciun apel nu corespunde filtrelor alese.':ZH?'没有符合筛选条件的项目。':'No calls match the selected filters.')+'</p><button type="button" class="btn btn-sm btn-ghost" data-clear>'+(RO?'Resetează filtrele':ZH?'重置筛选':'Clear filters')+'</button>';
     list.parentNode.insertBefore(empty,list.nextSibling);
-    if(cnt){cnt.setAttribute('aria-live','polite')}
     var PAGE=30, limit=PAGE;
     var more=document.createElement('div');more.className='calls-more';more.innerHTML='<button type="button" class="btn btn-ghost"></button>';
     empty.parentNode.insertBefore(more,empty.nextSibling);var moreBtn=more.firstChild;
@@ -211,16 +224,17 @@
       for(var i=0;i<cards.length;i++){if(!cards[i].hidden&&cards[i]._n===limit-PAGE){first=cards[i];break}}
       var a=first&&first.querySelector('a');a&&a.focus()});
     function apply(keep){if(!keep)limit=PAGE;var s=norm(q.value.trim()),terms=s.split(/\s+/).filter(Boolean),k=0;
-      cards.forEach(function(c){var cat=(c.getAttribute('data-cat')||'');var ok=(active==='all'||cat.split(' ').indexOf(active)>-1)&&terms.every(function(t){return c._t.indexOf(t)>-1});
+      cards.forEach(function(c){var cat=(c.getAttribute('data-cat')||'');var fb=fBen?fBen.value:'',fr=fReg?fReg.value:'';var ok=(active==='all'||cat.split(' ').indexOf(active)>-1)&&(!fb||(' '+(c.getAttribute('data-ben')||'')+' ').indexOf(' '+fb+' ')>-1)&&(!fr||(' '+(c.getAttribute('data-reg')||'')+' ').indexOf(' '+fr+' ')>-1)&&terms.every(function(t){return c._t.indexOf(t)>-1});
         c._n=ok?k:-1;c.hidden=!ok||k>=limit;if(ok)k++});
       var shown=Math.min(k,limit);
-      if(cnt)cnt.textContent=k; empty.hidden=k>0;
+      if(cnt)cnt.textContent=k; var shEl=$('#call-shown'); if(shEl)shEl.textContent=shown; empty.hidden=k>0;
       more.hidden=k<=limit; moreBtn.textContent=(RO?'Arată mai multe':ZH?'显示更多':'Show more')+' ('+(k-shown)+(RO?' rămase)':ZH?' 个剩余)':' remaining)')}
     function setF(f){active=f;$$('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false')});apply()}
     q.addEventListener('input',function(){apply()});
     if(sortSel)sortSel.addEventListener('change',function(){sortCards(sortSel.value);apply()});
+    [fBen,fReg].forEach(function(x){x&&x.addEventListener('change',function(){apply()})});
     $$('.filters button').forEach(function(b){b.addEventListener('click',function(){setF(b.getAttribute('data-f'))})});
-    empty.querySelector('[data-clear]').addEventListener('click',function(){q.value='';setF('all');q.focus()});
+    empty.querySelector('[data-clear]').addEventListener('click',function(){q.value='';if(fBen)fBen.value='';if(fReg)fReg.value='';setF('all');q.focus()});
     var h=location.hash.replace('#','');if(h&&$('.filters button[data-f="'+h+'"]'))setF(h);else apply();
   }
 })();
