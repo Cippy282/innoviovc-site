@@ -3,7 +3,7 @@
  "updated": "2026-12-08T07:42:33+02:00",
  "fetchedAt": "2026-12-08T07:42:33+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 413,
+ "count": 412,
  "withoutDeadline": 5,
  "conflicts": 2,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
@@ -177,62 +177,6 @@
    "budgetCallNational": "7.970.762 EUR",
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-dezvoltarea-intreprinderilor-si-a-antreprenoriatului-componenta-sprijin-pentru-infrastructura-de-afaceri-realizarea-infrastr/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-08T07:42:33+02:00",
-   "verifiedAt": "2026-12-08T07:42:33+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-telemedicina-apararii-apelul-de-proiecte-nr-2",
-   "code": null,
-   "title": "Ghidul Solicitantului „Telemedicina Apărării”, apelul de proiecte nr. 2",
-   "program": "Programul Creștere Inteligentă, Digitalizare și Instrumente Financiare",
-   "programDetail": "Programul Creștere Inteligentă, Digitalizare și Instrumente Financiare",
-   "callType": "Necompetitiv, cu termen limită de depunere",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Autoritate publică centrală",
-    "Instituții de sănătate publică",
-    "Ministerul Apărării Naţionale",
-    "Serviciul de Telecomunicaţii Speciale",
-    "Spitalul Universitar de Urgență Militar Central „Dr. Carol Davila”"
-   ],
-   "beneficiaryTypes": [
-    "cercetare",
-    "public"
-   ],
-   "domains": [
-    "Apărare",
-    "Sănătate"
-   ],
-   "zones": [
-    "Acoperire Națională"
-   ],
-   "regions": [
-    "national"
-   ],
-   "categories": [
-    "cercetare",
-    "digital",
-    "imm",
-    "public",
-    "sanatate"
-   ],
-   "openingDateRaw": "02 decembrie 2026",
-   "openingDate": "2026-12-02T23:59+02:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "08 decembrie 2026 17:00",
-   "deadline": "2026-12-08T17:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "1.406.538 EUR",
-   "budgetCallNational": "509.495 EUR",
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-telemedicina-apararii-apelul-de-proiecte-nr-2/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-08T07:42:33+02:00",
    "verifiedAt": "2026-12-08T07:42:33+02:00"
