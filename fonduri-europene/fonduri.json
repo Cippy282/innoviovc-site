@@ -3,7 +3,7 @@
  "updated": "2026-12-16T09:41:42+02:00",
  "fetchedAt": "2026-12-16T09:41:42+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 409,
+ "count": 407,
  "withoutDeadline": 5,
  "conflicts": 0,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
@@ -4196,45 +4196,6 @@
    "verifiedAt": null
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
-   "code": null,
-   "title": "Apel pentru startup-uri Seedbed Venture Catalyst",
-   "program": "Pilonul III – O Europă inovatoare",
-   "programDetail": null,
-   "callType": null,
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
-   "beneficiaries": [],
-   "beneficiaryTypes": [],
-   "domains": [],
-   "zones": [],
-   "regions": [
-    "ue"
-   ],
-   "categories": [
-    "cercetare",
-    "imm"
-   ],
-   "openingDateRaw": "06 noiembrie 2026",
-   "openingDate": "2026-11-06T23:59+02:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "16 decembrie 2026 14:00",
-   "deadline": "2026-12-16T14:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "lista portalului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": null,
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
-   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": null
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15982",
    "code": null,
    "title": "Sprijin cuprinzător și incluziv pentru femeile și fetele victime ale violenței de gen",
@@ -6057,55 +6018,6 @@
    "budgetCallNational": null,
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-step-vet-formare-profesionala-la-locul-de-munca-pentru-elevii-din-invatamantul-profesional-si-tehnic-inclusiv-invatamantul-dual-si-invatamantul-postliceal-in-tehnolog/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti",
-   "code": null,
-   "title": "1.4.3 Creșterea Competitivității IMM din cadrul ITI",
-   "program": "Programul Regional Centru",
-   "programDetail": "Programul Regional Centru",
-   "callType": "Competitiv",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "IMM",
-    "Microîntreprindere",
-    "Start-up"
-   ],
-   "beneficiaryTypes": [
-    "imm"
-   ],
-   "domains": [
-    "Competitivitate"
-   ],
-   "zones": [
-    "Regiunea Centru"
-   ],
-   "regions": [
-    "centru"
-   ],
-   "categories": [
-    "imm",
-    "public"
-   ],
-   "openingDateRaw": "16 noiembrie 2026",
-   "openingDate": "2026-11-16T23:59+02:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "16 decembrie 2026 12:00",
-   "deadline": "2026-12-16T12:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "7.647.059 EUR",
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-16T09:41:42+02:00",
    "verifiedAt": "2026-12-16T09:41:42+02:00"
