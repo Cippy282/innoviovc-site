@@ -3,7 +3,7 @@
  "updated": "2026-12-15T12:36:38+02:00",
  "fetchedAt": "2026-12-15T12:36:38+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 407,
+ "count": 403,
  "withoutDeadline": 5,
  "conflicts": 0,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
@@ -94,7 +94,7 @@
    "openingDateRaw": "15 decembrie 2026",
    "openingDate": "2026-12-15T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "31 august 2027 14:00",
    "deadline": "2027-08-31T14:00+03:00",
    "deadlinePrecision": "minut",
@@ -136,7 +136,7 @@
    "openingDateRaw": "15 decembrie 2026",
    "openingDate": "2026-12-15T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "29 ianuarie 2027 00:00",
    "deadline": "2027-01-29T00:00+02:00",
    "deadlinePrecision": "minut",
@@ -445,7 +445,7 @@
    "openingDateRaw": "15 decembrie 2026",
    "openingDate": "2026-12-15T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "30 decembrie 2026 23:59",
    "deadline": "2026-12-30T23:59+02:00",
    "deadlinePrecision": "minut",
@@ -4858,45 +4858,6 @@
    "verifiedAt": null
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16381",
-   "code": null,
-   "title": "Burse de studiu pentru Programul de Formare Avansată VIC FSTP – UNINT 2026-2027",
-   "program": "Programul Europa Digitală",
-   "programDetail": null,
-   "callType": null,
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
-   "beneficiaries": [],
-   "beneficiaryTypes": [],
-   "domains": [],
-   "zones": [],
-   "regions": [
-    "ue"
-   ],
-   "categories": [
-    "digital",
-    "educatie"
-   ],
-   "openingDateRaw": "06 octombrie 2026",
-   "openingDate": "2026-10-06T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "15 decembrie 2026 15:00",
-   "deadline": "2026-12-15T15:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "lista portalului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": null,
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16381",
-   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-15T12:36:38+02:00",
-   "verifiedAt": null
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-cbch",
    "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
    "title": "Centre cibernetice transfrontaliere",
@@ -8284,45 +8245,6 @@
    "verifiedAt": null
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13903",
-   "code": null,
-   "title": "Granturile WoodStock vor sprijini soluții de construcții din lemn inteligente din punct de vedere climatic",
-   "program": "Pilonul III – O Europă inovatoare",
-   "programDetail": null,
-   "callType": null,
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
-   "beneficiaries": [],
-   "beneficiaryTypes": [],
-   "domains": [],
-   "zones": [],
-   "regions": [
-    "ue"
-   ],
-   "categories": [
-    "cercetare",
-    "energie"
-   ],
-   "openingDateRaw": "15 septembrie 2026",
-   "openingDate": "2026-09-15T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "15 decembrie 2026 19:00",
-   "deadline": "2026-12-15T19:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "lista portalului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": null,
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13903",
-   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-15T12:36:38+02:00",
-   "verifiedAt": null
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15721",
    "code": null,
    "title": "Construirea unei economii albastre sustenabile și inovatoare: stăpânirea oportunităților digitale și promovarea rezilienței",
@@ -10589,51 +10511,6 @@
    "verifiedAt": "2026-12-15T12:36:38+02:00"
   },
   {
-   "id": "https://oportunitati-ue.gov.ro/apel/cresterea-eficacitatii-si-rezilientei-sistemelor-de-sanatate-in-domeniul-oncologie-prin-dezvoltarea-de-instrumente-de-lucru-mecanisme-si-prin-formarea-actualizarea-competentelor-practicienilor-implica",
-   "code": null,
-   "title": "Creșterea eficacității și rezilienței sistemelor de sănătate în domeniul oncologie prin dezvoltarea de instrumente de lucru/mecanisme și prin formarea/actualizarea competențelor practicienilor implicați",
-   "program": "Programul Sănătate",
-   "programDetail": "Programul Sănătate",
-   "callType": "Competitiv - Termen limitat de depunere",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Instituții de sănătate publică"
-   ],
-   "beneficiaryTypes": [],
-   "domains": [
-    "Sănătate"
-   ],
-   "zones": [
-    "Acoperire Națională"
-   ],
-   "regions": [
-    "national"
-   ],
-   "categories": [
-    "educatie",
-    "sanatate"
-   ],
-   "openingDateRaw": "29 mai 2026",
-   "openingDate": "2026-05-29T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "15 decembrie 2026 17:00",
-   "deadline": "2026-12-15T17:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "16.109.860 EUR",
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/cresterea-eficacitatii-si-rezilientei-sistemelor-de-sanatate-in-domeniul-oncologie-prin-dezvoltarea-de-instrumente-de-lucru-mecanisme-si-prin-formarea-actualizarea-competentelor-practicienilor-implica/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-15T12:36:38+02:00",
-   "verifiedAt": "2026-12-15T12:36:38+02:00"
-  },
-  {
    "id": "https://oportunitati-ue.gov.ro/apel/dezvoltarea-transportului-naval-si-multimodal",
    "code": null,
    "title": "Dezvoltarea transportului naval și multimodal",
@@ -11084,65 +10961,6 @@
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
    "fetchedAt": "2026-12-15T12:36:38+02:00",
    "verifiedAt": null
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-mobilitate-verde-prioritatile-3-si-4-atenuarea-impact",
-   "code": null,
-   "title": "Ghidul Solicitantului pentru acțiunea „Energie verde accesibilă și mobilitate nepoluantă”, componenta „Mobilitate verde”, Prioritățile 3 și 4 – Atenuarea impactului socio-economic al tranziției la neutralitatea climatică în județele Dolj și Galați",
-   "program": "Programul Dezvoltare Durabilă și Tranziție Justă",
-   "programDetail": "Programul Dezvoltare Durabilă și Tranziție Justă",
-   "callType": "Necompetitiv, cu depunere continuă, cu termen limită de depunere",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Autoritate publică locală",
-    "Parteneriate",
-    "UAT",
-    "UAT județ",
-    "UAT municipii",
-    "UAT rural",
-    "UAT urban"
-   ],
-   "beneficiaryTypes": [
-    "public"
-   ],
-   "domains": [
-    "Digitalizare",
-    "Infrastructură",
-    "Mediu",
-    "Transport"
-   ],
-   "zones": [
-    "Dolj",
-    "Galați"
-   ],
-   "regions": [
-    "se",
-    "svo"
-   ],
-   "categories": [
-    "digital",
-    "energie",
-    "public"
-   ],
-   "openingDateRaw": "15 iunie 2026",
-   "openingDate": "2026-06-15T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "15 decembrie 2026 16:00",
-   "deadline": "2026-12-15T16:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "21.825.000 EUR",
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-mobilitate-verde-prioritatile-3-si-4-atenuarea-impact/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-15T12:36:38+02:00",
-   "verifiedAt": "2026-12-15T12:36:38+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-usi-2027-ls-ira-cuxs",
