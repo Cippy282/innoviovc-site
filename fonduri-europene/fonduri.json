@@ -1,13 +1,89 @@
 {
  "schema": 3,
- "updated": "2026-12-16T09:41:42+02:00",
- "fetchedAt": "2026-12-16T09:41:42+02:00",
+ "updated": "2026-12-17T10:24:22+02:00",
+ "fetchedAt": "2026-12-17T10:24:22+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 407,
+ "count": 413,
  "withoutDeadline": 5,
  "conflicts": 0,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
  "calls": [
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-cb",
+   "code": "ERASMUS-EDU-2027-POL-EXP-CB",
+   "title": "Capacity building for advisory and support services on evidence-based school improvement",
+   "program": "Tineret",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "social"
+   ],
+   "openingDateRaw": "16 decembrie 2026",
+   "openingDate": "2026-12-16T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": false,
+   "deadlineRaw": "11 martie 2027 02:00",
+   "deadline": "2027-03-11T02:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-cb",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ucpm-2027-response-iba",
+   "code": "UCPM-2027-RESPONSE-IBA",
+   "title": "UCPM response emergency actions",
+   "program": "Mecanismul de protecție civilă al Uniunii",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "altele"
+   ],
+   "openingDateRaw": "16 decembrie 2026",
+   "openingDate": "2026-12-16T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": false,
+   "deadlineRaw": "05 ianuarie 2027 02:00",
+   "deadline": "2027-01-05T02:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ucpm-2027-response-iba",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t01-edtech",
    "code": "ERASMUS-EDU-2027-POL-EXP-T01-EDTECH",
@@ -32,7 +108,7 @@
    "openingDateRaw": "16 decembrie 2026",
    "openingDate": "2026-12-16T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "11 martie 2027 02:00",
    "deadline": "2027-03-11T02:00+02:00",
    "deadlinePrecision": "minut",
@@ -44,7 +120,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t01-edtech",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -72,7 +148,7 @@
    "openingDateRaw": "16 decembrie 2026",
    "openingDate": "2026-12-16T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "11 martie 2027 02:00",
    "deadline": "2027-03-11T02:00+02:00",
    "deadlinePrecision": "minut",
@@ -84,7 +160,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -136,8 +212,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/operatiunea-b-sprijinirea-eficientei-energetice-in-cladiri-publice-inclusiv-a-celor-cu-statut-de-monument-istoric/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/asigurarea-functionarii-sistemului-de-management-al-pr-sud-muntenia-2021-2027-avand-solicitant-de-finantare-agentia-pentru-dezvoltare-regionala-sud-muntenia-directia-economica-3",
@@ -172,8 +248,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/asigurarea-functionarii-sistemului-de-management-al-pr-sud-muntenia-2021-2027-avand-solicitant-de-finantare-agentia-pentru-dezvoltare-regionala-sud-muntenia-directia-economica-3/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-patrimoniu-unesco-pnrr",
@@ -224,8 +300,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-patrimoniu-unesco-pnrr/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-intensificarea-cresterii-sustenabile-si-cresterea-competitivitatii-prin-sprijinirea-clusterelor",
@@ -273,8 +349,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-intensificarea-cresterii-sustenabile-si-cresterea-competitivitatii-prin-sprijinirea-clusterelor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-naric",
@@ -300,7 +376,7 @@
    "openingDateRaw": "16 decembrie 2026",
    "openingDate": "2026-12-16T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "15 iulie 2027 02:00",
    "deadline": "2027-07-15T02:00+03:00",
    "deadlinePrecision": "minut",
@@ -312,7 +388,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-naric",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -339,7 +415,7 @@
    "openingDateRaw": "16 decembrie 2026",
    "openingDate": "2026-12-16T23:59+02:00",
    "openingPrecision": "zi",
-   "upcoming": true,
+   "upcoming": false,
    "deadlineRaw": "15 iulie 2027 02:00",
    "deadline": "2027-07-15T02:00+03:00",
    "deadlinePrecision": "minut",
@@ -351,7 +427,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-ehea",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -393,8 +469,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-1314-prsm_p7-at-at-prsm_a8-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/sprijin-financiar-in-cadrul-prioritatii-7-asistenta-tehnica",
@@ -445,8 +521,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-financiar-in-cadrul-prioritatii-7-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/actiunea-2-1-1-investitii-in-acvacultura-apelul-4-2",
@@ -498,8 +574,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/actiunea-2-1-1-investitii-in-acvacultura-apelul-4-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/promovarea-infrastructurii-pentru-o-mobilitate-cu-emisii-zero-in-sprijinul-intreprinderilor-si-comunitatilor-e-move-ro-submasura-3-2",
@@ -548,8 +624,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/promovarea-infrastructurii-pentru-o-mobilitate-cu-emisii-zero-in-sprijinul-intreprinderilor-si-comunitatilor-e-move-ro-submasura-3-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-7-rso5-1-rso5-2-1-neb-ghidul-solicitantului-pentru-implementarea-initiativei-new-european-bauhaus-decembrie-2026",
@@ -600,8 +676,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-7-rso5-1-rso5-2-1-neb-ghidul-solicitantului-pentru-implementarea-initiativei-new-european-bauhaus-decembrie-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-dezvoltarea-intreprinderilor-si-a-antreprenoriatului-componenta-sprijin-pentru-infrastructura-de-afaceri-realizarea-infrastr",
@@ -651,8 +727,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-dezvoltarea-intreprinderilor-si-a-antreprenoriatului-componenta-sprijin-pentru-infrastructura-de-afaceri-realizarea-infrastr/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/programul-vizand-sisteme-de-alimentare-cuapa-canalizare-si-epurare-a-apelor-uzate-2026",
@@ -702,8 +778,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/programul-vizand-sisteme-de-alimentare-cuapa-canalizare-si-epurare-a-apelor-uzate-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/scoli-pentru-viitor-iti-valea-jiului-2",
@@ -754,8 +830,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/scoli-pentru-viitor-iti-valea-jiului-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare",
@@ -823,8 +899,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-aifsw-15",
@@ -862,7 +938,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-aifsw-15",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -900,7 +976,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -939,7 +1015,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -975,8 +1051,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-dezvoltare-teritoriala-integrata-apelul-2-de-proiecte-dedicat-patrimoniului-cultural-din-mediul-rural/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-pcoop-engo",
@@ -1013,7 +1089,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-pcoop-engo",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1051,7 +1127,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-ne",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1089,7 +1165,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-youth-tog",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1127,7 +1203,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-ssa",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1165,7 +1241,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-wb",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1203,7 +1279,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-smc",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1242,7 +1318,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-7a",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1281,7 +1357,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-1",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1320,7 +1396,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-6",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1359,7 +1435,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-9",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1398,7 +1474,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-8a",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1437,7 +1513,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-2",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1476,7 +1552,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-11",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1515,7 +1591,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1554,7 +1630,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1593,7 +1669,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-5a",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1632,7 +1708,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-3",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1671,7 +1747,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1709,7 +1785,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/just-2027-jcoo-civil-ejn",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1747,7 +1823,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/just-2027-jcoo-criminal",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1785,7 +1861,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-humaid-2027-qual-label",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1823,7 +1899,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-humaid-2027-volun",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1861,7 +1937,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-solid-2027-vthpa",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1900,7 +1976,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-06",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1938,7 +2014,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-11",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -1976,7 +2052,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2014,7 +2090,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2053,7 +2129,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2091,7 +2167,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-09",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2129,7 +2205,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-04",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2168,7 +2244,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2207,7 +2283,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2245,7 +2321,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2284,7 +2360,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-07",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2323,7 +2399,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-tt",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2362,7 +2438,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-chair",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2401,7 +2477,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-module",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2440,7 +2516,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-coe",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2480,7 +2556,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-eu-dig-eco",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2519,7 +2595,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-schools",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2558,7 +2634,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-eu-edu-cul",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2596,7 +2672,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-non-eu-canada",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2634,7 +2710,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-non-eu-ua-mld",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2673,7 +2749,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pcoop-engo",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2712,7 +2788,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17101",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2750,7 +2826,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17563",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2788,7 +2864,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17562",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -2837,8 +2913,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-minimis-sprijin-acordat-microintreprinderilor-imm-urilor-si-intreprinderilor-mici-cu-capitalizare-de-piata-medie-prin-instrument-financiar-de-tip-garantie-combinat-cu-gra/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/restart-femei-pe-piata-muncii",
@@ -2899,8 +2975,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/restart-femei-pe-piata-muncii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prnv-2026-131-i-1-sprijin-pentru-dezvoltarea-de-tehnologii-strategice-pentru-europa-step",
@@ -2948,8 +3024,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prnv-2026-131-i-1-sprijin-pentru-dezvoltarea-de-tehnologii-strategice-pentru-europa-step/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-teach-aca",
@@ -2987,7 +3063,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-teach-aca",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3026,7 +3102,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17061",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3065,7 +3141,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17002",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3103,7 +3179,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-lssncese",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3141,7 +3217,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sncese",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3180,7 +3256,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17481",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3219,7 +3295,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-emjm-design",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3258,7 +3334,122 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-emjm-mob",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-cb",
+   "code": "ERASMUS-SPORT-2027-CB",
+   "title": "ERASMUS-SPORT-2027-CB – Consolidarea capacităților în domeniul sportului",
+   "program": "Tineret",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "educatie",
+    "social"
+   ],
+   "openingDateRaw": "17 decembrie 2026",
+   "openingDate": "2026-12-17T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": true,
+   "deadlineRaw": "09 martie 2027 02:00",
+   "deadline": "2027-03-09T02:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-cb",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sscp",
+   "code": "ERASMUS-SPORT-2027-SSCP",
+   "title": "Parteneriate la scară mică",
+   "program": "Tineret",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "social"
+   ],
+   "openingDateRaw": "17 decembrie 2026",
+   "openingDate": "2026-12-17T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": true,
+   "deadlineRaw": "09 martie 2027 02:00",
+   "deadline": "2027-03-09T02:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sscp",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-scp",
+   "code": "ERASMUS-SPORT-2027-SCP",
+   "title": "Parteneriate de cooperare",
+   "program": "Tineret",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "social"
+   ],
+   "openingDateRaw": "17 decembrie 2026",
+   "openingDate": "2026-12-17T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": true,
+   "deadlineRaw": "09 martie 2027 02:00",
+   "deadline": "2027-03-09T02:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-scp",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3307,8 +3498,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/primii-program-pentru-reusita-invatamantului-primar-prin-masuri-integrate-de-interventie/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17261",
@@ -3346,7 +3537,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17261",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3384,7 +3575,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17463",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3423,7 +3614,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17461",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3463,7 +3654,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17236",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3517,8 +3708,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-dezvoltare-teritoriala-integrata-patrimoniu-cultural-in-mediul-rural-apel-nr-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-114-sprijin-pentru-ecosistemul-de-inovare-si-transfer-tehnologic",
@@ -3570,8 +3761,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-114-sprijin-pentru-ecosistemul-de-inovare-si-transfer-tehnologic/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-microregiunea-tara-fagarasului-relansare-2026",
@@ -3622,8 +3813,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-microregiunea-tara-fagarasului-relansare-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-motii-tara-de-piatra-2",
@@ -3674,8 +3865,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-motii-tara-de-piatra-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-valea-jiului-relansare-2",
@@ -3726,8 +3917,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-valea-jiului-relansare-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-valea-jiului-relansare",
@@ -3786,8 +3977,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-valea-jiului-relansare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-microregiunea-tara-fagarasului-relansare",
@@ -3838,8 +4029,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-microregiunea-tara-fagarasului-relansare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/bv1b6-actiuni-specifice-dotarea-politiei-de-frontiera-romane-pentru-cresterea-capacitatii-operationale-a-frontex2",
@@ -3880,8 +4071,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/bv1b6-actiuni-specifice-dotarea-politiei-de-frontiera-romane-pentru-cresterea-capacitatii-operationale-a-frontex2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/bv23b-dezvoltarea-cooperarii-consulare-si-a-programelor-de-formare",
@@ -3923,8 +4114,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/bv23b-dezvoltarea-cooperarii-consulare-si-a-programelor-de-formare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17281",
@@ -3961,7 +4152,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17281",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -3999,7 +4190,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2027-poc",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4037,7 +4228,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4075,7 +4266,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-accelerator-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4114,7 +4305,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4153,7 +4344,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4192,7 +4383,46 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17243",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": null
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
+   "code": null,
+   "title": "Apel pentru startup-uri Seedbed Venture Catalyst",
+   "program": "Pilonul III – O Europă inovatoare",
+   "programDetail": null,
+   "callType": null,
+   "status": "Activ",
+   "statusSource": "lista oportunitati-ue.gov.ro",
+   "verification": "Date preluate din lista portalului (apel gestionat de Comisia Europeană).",
+   "beneficiaries": [],
+   "beneficiaryTypes": [],
+   "domains": [],
+   "zones": [],
+   "regions": [
+    "ue"
+   ],
+   "categories": [
+    "cercetare",
+    "imm"
+   ],
+   "openingDateRaw": "06 noiembrie 2026",
+   "openingDate": "2026-11-06T23:59+02:00",
+   "openingPrecision": "zi",
+   "upcoming": false,
+   "deadlineRaw": "27 ianuarie 2027 14:00",
+   "deadline": "2027-01-27T14:00+02:00",
+   "deadlinePrecision": "minut",
+   "deadlineSource": "lista portalului",
+   "timezone": "Europe/Bucharest (ora afișată de portal)",
+   "conflictWith": [],
+   "budgetCallEU": null,
+   "budgetCallNational": null,
+   "maxGrantPerProject": null,
+   "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
+   "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4230,7 +4460,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15982",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4268,7 +4498,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4306,7 +4536,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-histmigration",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4344,7 +4574,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-gencrime-2",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4382,7 +4612,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-gencrime-1",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4420,7 +4650,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-holocaustjew",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4458,7 +4688,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-transition",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4496,7 +4726,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-values",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4534,7 +4764,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4573,7 +4803,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17021",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4612,7 +4842,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16621",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4650,7 +4880,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15741",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4689,7 +4919,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17237",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4727,7 +4957,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17238",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4767,7 +4997,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16941",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4817,8 +5047,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/programul-sme-eco-tech/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17044",
@@ -4856,7 +5086,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17044",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4895,7 +5125,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16261",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -4943,8 +5173,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pactul-de-integritate/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued",
@@ -4982,7 +5212,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5021,7 +5251,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17181",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5060,7 +5290,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15386",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5098,7 +5328,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-cbch",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5136,7 +5366,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-natch",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5174,7 +5404,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16781",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5212,7 +5442,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16761",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5251,7 +5481,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5289,7 +5519,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16962",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5327,7 +5557,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16981",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5365,7 +5595,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16961",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5404,7 +5634,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17121",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5442,7 +5672,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imreg-2026-infome",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5480,7 +5710,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16542",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5518,7 +5748,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17043",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5557,7 +5787,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16881",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5595,7 +5825,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/pppa-sport-2026-emergency-youth",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5634,7 +5864,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16841",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5683,8 +5913,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apel-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2-noiembrie-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-pentru-componenta-asistenta-tehnica-pentru-prioritatile-de-tranzitie-justa",
@@ -5742,8 +5972,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-pentru-componenta-asistenta-tehnica-pentru-prioritatile-de-tranzitie-justa/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-2-1-2-platforma-regionala-pilot-de-open-inovation-in-domeniul-smart-city-apel-2-octombrie-2026",
@@ -5794,8 +6024,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-2-1-2-platforma-regionala-pilot-de-open-inovation-in-domeniul-smart-city-apel-2-octombrie-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-og",
@@ -5832,7 +6062,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-og",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5871,7 +6101,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5909,7 +6139,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17041",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -5948,7 +6178,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-eur-univ",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6019,8 +6249,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-step-vet-formare-profesionala-la-locul-de-munca-pentru-elevii-din-invatamantul-profesional-si-tehnic-inclusiv-invatamantul-dual-si-invatamantul-postliceal-in-tehnolog/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prse-2-1-b-2-2026-sprijinirea-eficientei-energetice-in-cladiri-publice-inclusiv-a-celor-cu-statut-de-monument-istoric-2-1-b-proiecte-ale-caror-documentatii-au-fost-pregatite-prin-instrumentul-ele-2",
@@ -6084,8 +6314,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prse-2-1-b-2-2026-sprijinirea-eficientei-energetice-in-cladiri-publice-inclusiv-a-celor-cu-statut-de-monument-istoric-2-1-b-proiecte-ale-caror-documentatii-au-fost-pregatite-prin-instrumentul-ele-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/just-2027-jtra",
@@ -6122,7 +6352,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/just-2027-jtra",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6177,8 +6407,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/42638/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16741",
@@ -6215,7 +6445,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16741",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6269,8 +6499,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-dezvoltarea-tehnologiilor-strategice/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16143",
@@ -6308,7 +6538,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16143",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6346,7 +6576,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16641",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6401,8 +6631,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prv-5-1-c-1-sistem-de-transport-inter-si-intrajudetean/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-locuinte-sociale",
@@ -6457,8 +6687,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-locuinte-sociale/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33",
@@ -6496,7 +6726,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6535,7 +6765,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-02-connect-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6574,7 +6804,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2026-07-cross-04",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6613,7 +6843,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-04",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6651,7 +6881,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-50",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6701,8 +6931,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-sdt-neb-1-lansarea-ghidului-solicitantului-pentru-apelul-strategii-de-dezvoltare-teritoriala-initiativa-new-european-bauhaus-neb/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/scoli-pentru-viitor",
@@ -6758,8 +6988,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/scoli-pentru-viitor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/lansare-competitie-granturi-institutionale-pentru-acordarea-de-burse-de-cercetare-postdoctorale-bpd2026",
@@ -6806,8 +7036,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/lansare-competitie-granturi-institutionale-pentru-acordarea-de-burse-de-cercetare-postdoctorale-bpd2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-04-08",
@@ -6846,7 +7076,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-04-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6886,7 +7116,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-04-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6925,7 +7155,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-04-11",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -6993,8 +7223,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/universitati-deschise/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/diversificarea-si-flexibilizarea-serviciilor-de-educatie-timpurie-relansare-2026",
@@ -7058,8 +7288,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/diversificarea-si-flexibilizarea-serviciilor-de-educatie-timpurie-relansare-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-04-01",
@@ -7097,7 +7327,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-04-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7136,7 +7366,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7174,7 +7404,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7213,7 +7443,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7252,7 +7482,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7290,7 +7520,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7328,7 +7558,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7367,7 +7597,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-04",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7406,7 +7636,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7446,7 +7676,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-09",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7484,7 +7714,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7524,7 +7754,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-13",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7564,7 +7794,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-02-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7604,7 +7834,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-12",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7644,7 +7874,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-06-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7683,7 +7913,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-05-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7726,8 +7956,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/bv15b-imbunatatirea-cooperarii-interinstitutionale-la-nivel-national-european-si-cu-tari-terte-si-activitati-de-formare-studii-schimb-de-bune-practici-si-de-expertiza-in-domeniul-managementului-in/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/am12c-continuarea-consolidarii-capacitatii-sistemului-national-de-azil-in-ceea-ce-priveste-infrastructura-si-serviciile-inclusiv-la-nivel-local-si-regional",
@@ -7768,8 +7998,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/am12c-continuarea-consolidarii-capacitatii-sistemului-national-de-azil-in-ceea-ce-priveste-infrastructura-si-serviciile-inclusiv-la-nivel-local-si-regional/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost",
@@ -7837,8 +8067,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului",
@@ -7900,8 +8130,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-coordprep",
@@ -7938,7 +8168,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-coordprep",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -7976,7 +8206,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-regcabh",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8014,7 +8244,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-cyberai",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8052,7 +8282,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ncc",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8090,7 +8320,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-euleg",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8129,7 +8359,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ai4sme",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8167,7 +8397,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-dualuse",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8205,7 +8435,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15522",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8243,7 +8473,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15569",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8283,7 +8513,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13301",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8321,7 +8551,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2027-cog",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8360,7 +8590,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16061",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8398,7 +8628,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8439,7 +8669,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15721",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8478,7 +8708,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15441",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8516,7 +8746,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15581",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8566,8 +8796,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-finantarea-proiectelor-pentru-digitalizarea-imm-urilor-si-a-intreprinderilor-cu-capitalizare-medie-realizata-prin-hub-uri-de-inovare-digitala-europene-edih/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-pentru-sustinerea-activitatii-crescatorilor-din-sectorul-bovin-in-anul-2026",
@@ -8620,8 +8850,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-pentru-sustinerea-activitatii-crescatorilor-din-sectorul-bovin-in-anul-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-pentru-sustinerea-activitatii-crescatorilor-din-sectorul-suin-in-anul-2026",
@@ -8675,8 +8905,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-pentru-sustinerea-activitatii-crescatorilor-din-sectorul-suin-in-anul-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/am10b-sprijin-operational-sistemul-european-comun-de-azil",
@@ -8717,8 +8947,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/am10b-sprijin-operational-sistemul-european-comun-de-azil/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15122",
@@ -8755,7 +8985,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15122",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8794,7 +9024,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14962",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8832,7 +9062,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15082",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8871,7 +9101,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15083",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -8918,8 +9148,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-p1-rso1-1-1-4-ghidul-solicitantului-pentru-dezvoltarea-inovativa-a-clusterelor-apel-1/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prc-1218-prc_p1-op1-interventia-1-5-1-incubatoare-si-acceleratoare-de-afaceri-apel-2",
@@ -8977,8 +9207,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prc-1218-prc_p1-op1-interventia-1-5-1-incubatoare-si-acceleratoare-de-afaceri-apel-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta",
@@ -9042,8 +9272,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-renovarea-energetica-minora-moderata-sau-aprofundata-a-cladirilor-rezidentiale-multifamiliale-pentru-comunitati",
@@ -9106,8 +9336,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-renovarea-energetica-minora-moderata-sau-aprofundata-a-cladirilor-rezidentiale-multifamiliale-pentru-comunitati/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-companiilor-prin-intermediul-infrastructurilor-suport-de-afaceri-parcuri-industriale",
@@ -9164,8 +9394,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-companiilor-prin-intermediul-infrastructurilor-suport-de-afaceri-parcuri-industriale/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15261",
@@ -9203,7 +9433,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15261",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9255,8 +9485,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-continuarea-investitiilor-in-infrastructura-de-sanatate-din-regiunea-sud-est-sprijinita-initial-prin-planul-national-de-redresare-si-rezilienta/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare",
@@ -9310,8 +9540,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/strategii-teritoriale-integrate-pentru-localitatile-rurale",
@@ -9358,8 +9588,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/strategii-teritoriale-integrate-pentru-localitatile-rurale/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/dotarea-politiei-de-frontiera-romane-pentru-cresterea-capacitatii-operationale-a-frontex-ii",
@@ -9400,8 +9630,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/dotarea-politiei-de-frontiera-romane-pentru-cresterea-capacitatii-operationale-a-frontex-ii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-comunitatii-prin-infrastructuri-socio-culturale-si-educative-dedicate-incluziunii-sociale-ptj-prioritatea-3-dolj",
@@ -9454,8 +9684,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijinirea-comunitatii-prin-infrastructuri-socio-culturale-si-educative-dedicate-incluziunii-sociale-ptj-prioritatea-3-dolj/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/lansarea-apelului-competitiv-aferent-actiunii-4-1-dezvoltarea-mobilitatii-urbane-durabile-in-municipiile-regiunii-centru-inclusiv-zone-metropolitane-si-zone-functionale-urbane-apel-2026",
@@ -9505,8 +9735,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/lansarea-apelului-competitiv-aferent-actiunii-4-1-dezvoltarea-mobilitatii-urbane-durabile-in-municipiile-regiunii-centru-inclusiv-zone-metropolitane-si-zone-functionale-urbane-apel-2026/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/lansarea-apelului-competitiv-aferent-actiunii-8-1-dezvoltare-urbana-integrata-prin-regenerarea-spatiilor-publice-punerea-in-valoare-a-patrimoniului-infrastructurii-culturale-si-a-potential",
@@ -9559,8 +9789,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/lansarea-apelului-competitiv-aferent-actiunii-8-1-dezvoltare-urbana-integrata-prin-regenerarea-spatiilor-publice-punerea-in-valoare-a-patrimoniului-infrastructurii-culturale-si-a-potential/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-finantarea-proiectelor-dedicate-imbunatatirii-monitorizarii-calitatii-aerului-pentru-indeplinirea-cerintelor-de-monitorizare-si-reducere-a-emisiilor-rezultate-din-directiv",
@@ -9622,8 +9852,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-finantarea-proiectelor-dedicate-imbunatatirii-monitorizarii-calitatii-aerului-pentru-indeplinirea-cerintelor-de-monitorizare-si-reducere-a-emisiilor-rezultate-din-directiv/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14841",
@@ -9661,7 +9891,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14841",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9699,7 +9929,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-ihi-2026-13-two-stage-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9739,7 +9969,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-ihi-2026-13-two-stage-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9778,7 +10008,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-ihi-2026-13-two-stage-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9816,7 +10046,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14865",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9854,7 +10084,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14943",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9905,8 +10135,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-pentru-compensarea-costurilor-de-investitii-in-pentru-sisteme-de-management-integrat-al-deseurilor-necesare-pentru-imbunatatirea-modului-de-gestionare-a-deseurilor-municipale/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14704",
@@ -9943,7 +10173,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14704",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -9981,7 +10211,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10032,8 +10262,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-referitoare-la-granturi-pentru-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-specifice-de-accesare-a-fondurilor-din-programul-asistenta-tehnica-2021-2027-aferent-p2-imbunatatirea-capacitatii-de-gestionare-si-implementare-si-as",
@@ -10079,8 +10309,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-specifice-de-accesare-a-fondurilor-din-programul-asistenta-tehnica-2021-2027-aferent-p2-imbunatatirea-capacitatii-de-gestionare-si-implementare-si-as/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-privind-sprijinirea-investitiilor-in-noi-capacitati-de-producere-a-energiei-electrice-produsa-din-surse-regenerabile-pentru-autoconsumul-intreprinderilor-din-cadrul-sectorului-agricol",
@@ -10126,8 +10356,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-privind-sprijinirea-investitiilor-in-noi-capacitati-de-producere-a-energiei-electrice-produsa-din-surse-regenerabile-pentru-autoconsumul-intreprinderilor-din-cadrul-sectorului-agricol/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-clustere-inovative-sprijin-pentru-entitatile-de-management-ale-clusterelor",
@@ -10176,8 +10406,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-clustere-inovative-sprijin-pentru-entitatile-de-management-ale-clusterelor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-clustere-inovative-sprijin-pentru-parteneri-imm-uri",
@@ -10226,8 +10456,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-clustere-inovative-sprijin-pentru-parteneri-imm-uri/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-04-widening-01",
@@ -10264,7 +10494,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-04-widening-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10327,8 +10557,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/cr-ue-in-patrimoniu-granturi-pentru-inovare-in-patrimoniul-cultural-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pdd-1178-pdd_p5-op2-rso2-5-pdd_a16-proiecte-regionale-de-apa-si-apa-uzata",
@@ -10372,8 +10602,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pdd-1178-pdd_p5-op2-rso2-5-pdd_a16-proiecte-regionale-de-apa-si-apa-uzata/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14062",
@@ -10410,7 +10640,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14062",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10448,7 +10678,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14063",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10503,8 +10733,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/5-2-dezvoltarea-infrastructurii-educationale-la-nivelul-invatamantului-primar-si-secundar/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01",
@@ -10542,7 +10772,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10580,7 +10810,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14402",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10622,8 +10852,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-operational-vize-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/sprijin-operational-vize",
@@ -10664,8 +10894,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/sprijin-operational-vize/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/dezvoltarea-transportului-naval-si-multimodal",
@@ -10712,8 +10942,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/dezvoltarea-transportului-naval-si-multimodal/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2026-strat-env-sip-two-stage",
@@ -10750,7 +10980,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2026-strat-env-sip-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10788,7 +11018,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2026-strat-clima-sip-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10826,7 +11056,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2026-strat-nat-snap-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10864,7 +11094,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10903,7 +11133,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13985",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -10959,8 +11189,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-digitalizarea-imm-urilor-a-intreprinderilor-cu-capitalizare-medie-si-a-institutiilor-administratiei-publice-realizata-prin-hub-uri-de-inovare-digitala-europene-edih-cu-marca/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/cresterea-capacitatii-de-coordonare-a-activitatii-in-domeniul-transplantului-prin-dezvoltarea-de-instrumente-de-lucru-si-prin-derularea-campaniilor-de-promovare-informare-constientizare-privind-import",
@@ -11007,8 +11237,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/cresterea-capacitatii-de-coordonare-a-activitatii-in-domeniul-transplantului-prin-dezvoltarea-de-instrumente-de-lucru-si-prin-derularea-campaniilor-de-promovare-informare-constientizare-privind-import/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-imbunatatirea-capacitatii-de-gestionare-si-implementare-si-asigurare-a-transparentei-fondurilor-fedr-fc-fse-ftj-apel-de-proiecte-asigurarea-at-necesare-derularii-activitat",
@@ -11077,8 +11307,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-imbunatatirea-capacitatii-de-gestionare-si-implementare-si-asigurare-a-transparentei-fondurilor-fedr-fc-fse-ftj-apel-de-proiecte-asigurarea-at-necesare-derularii-activitat/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13726",
@@ -11116,7 +11346,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13726",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11154,7 +11384,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-usi-2027-ls-ira-cuxs",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11192,7 +11422,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2027-ls-ira-kec",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11230,7 +11460,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2027-fnlc-cpa-amds",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11268,7 +11498,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2027-ls-ira-pe",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11306,7 +11536,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2027-fnlc-cpa-c5isrs",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11344,7 +11574,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2027-fnlc-cpa-gnps",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11382,7 +11612,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-euratom-2027-01-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11420,8 +11650,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-908-prsm_p4-op3-rso3-2-prsm_a29-finantarea-infrastructurii-de-reincarcare-destinata-vehiculelor-electrice-in-cadrul-programului-regional-sud-muntenia-2021-2027/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/is21c-cresterea-numarului-de-operatiuni-de-cooperare-operativa-transfrontaliera-empact-2",
@@ -11462,8 +11692,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/is21c-cresterea-numarului-de-operatiuni-de-cooperare-operativa-transfrontaliera-empact-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/is21c-cresterea-numarului-de-operatiuni-de-cooperare-operativa-transfrontaliera-empact",
@@ -11504,8 +11734,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/is21c-cresterea-numarului-de-operatiuni-de-cooperare-operativa-transfrontaliera-empact/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326",
@@ -11542,7 +11772,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11580,7 +11810,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13327",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11618,7 +11848,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13328",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -11660,8 +11890,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/consolidarea-capacitatilor-privind-supravegherea-frontierelor-lansare-apel-de-proiecte-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/implementarea-pactului-privind-azilul-si-migratia-2",
@@ -11702,8 +11932,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/implementarea-pactului-privind-azilul-si-migratia-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/instituirea-dezvoltarea-si-optimizarea-sistemelor-tic-pentru-managementul-integrat-al-frontierelor-2",
@@ -11745,8 +11975,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/instituirea-dezvoltarea-si-optimizarea-sistemelor-tic-pentru-managementul-integrat-al-frontierelor-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/consolidarea-capacitatilor-privind-supravegherea-frontierelor-lansare-apel-de-proiecte",
@@ -11787,8 +12017,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/consolidarea-capacitatilor-privind-supravegherea-frontierelor-lansare-apel-de-proiecte/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/implementarea-pactului-privind-azilul-si-migratia",
@@ -11829,8 +12059,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/implementarea-pactului-privind-azilul-si-migratia/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/instituirea-dezvoltarea-si-optimizarea-sistemelor-tic-pentru-managementul-integrat-al-frontierelor",
@@ -11872,8 +12102,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/instituirea-dezvoltarea-si-optimizarea-sistemelor-tic-pentru-managementul-integrat-al-frontierelor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-2-rso1-2-1-ghidul-solicitantului-pentru-dezvoltarea-de-servicii-publice-digitale-noi-aflate-in-responsabilitatea-unitatilor-administrativ-teritoriale-judet-orientate-integrat-catre-me",
@@ -11924,8 +12154,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-2-rso1-2-1-ghidul-solicitantului-pentru-dezvoltarea-de-servicii-publice-digitale-noi-aflate-in-responsabilitatea-unitatilor-administrativ-teritoriale-judet-orientate-integrat-catre-me/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-finantarea-proiectelor-dedicate-mentinerii-imbunatatirii-starii-de-conservare-a-speciilor-si-habitatelor-prin-masuri-de-conservare",
@@ -11986,8 +12216,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-finantarea-proiectelor-dedicate-mentinerii-imbunatatirii-starii-de-conservare-a-speciilor-si-habitatelor-prin-masuri-de-conservare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-dezvoltarea-si-modernizarea-centrelor-de-agrement-tabere-scolare-pentru-copii-si-tineri",
@@ -12040,8 +12270,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-dezvoltarea-si-modernizarea-centrelor-de-agrement-tabere-scolare-pentru-copii-si-tineri/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-p8-asistenta-tehnica-apel-3",
@@ -12082,8 +12312,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-p8-asistenta-tehnica-apel-3/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12743",
@@ -12120,7 +12350,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12743",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12159,7 +12389,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13161",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12198,7 +12428,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12905",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12236,7 +12466,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12904",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12274,7 +12504,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12902",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12313,7 +12543,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-09",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12360,8 +12590,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/continuarea-investitiilor-in-infrastructura-unitatilor-sanitare-publice-cu-utilizare-duala-preluate-din-planul-national-de-redresare-si-rezilienta-pnrr-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/continuarea-investitiilor-in-infrastructura-unitatilor-sanitare-preluate-din-planul-national-de-redresare-si-rezilienta-pnrr-2",
@@ -12418,8 +12648,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/continuarea-investitiilor-in-infrastructura-unitatilor-sanitare-preluate-din-planul-national-de-redresare-si-rezilienta-pnrr-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-sprijinirea-dezvoltarii-infrastructurii-turistice-balneare-si-a-infrastructurii-de-agrement-din-orasele-regiunii-centru",
@@ -12465,8 +12695,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-stat-si-de-minimis-sprijinirea-dezvoltarii-infrastructurii-turistice-balneare-si-a-infrastructurii-de-agrement-din-orasele-regiunii-centru/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-10",
@@ -12504,7 +12734,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12542,7 +12772,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-11",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12581,7 +12811,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-12",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12620,7 +12850,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12660,7 +12890,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-13",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12699,7 +12929,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-07",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -12749,8 +12979,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-infrastructuri-culturale-publice/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/adrsvo-asistenta-tehnica-asigurarea-functionarii-sistemului-de-management",
@@ -12785,8 +13015,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/adrsvo-asistenta-tehnica-asigurarea-functionarii-sistemului-de-management/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-investitii",
@@ -12821,8 +13051,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-investitii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-3-rso2-1-1-eficienta-energetica-cladiri-rezidentiale-mrjm",
@@ -12871,8 +13101,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-3-rso2-1-1-eficienta-energetica-cladiri-rezidentiale-mrjm/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pdd-854-managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-consolidare-a-capacitatii-administrative",
@@ -12940,8 +13170,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pdd-854-managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-consolidare-a-capacitatii-administrative/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pdd-851-managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-investitii",
@@ -13009,8 +13239,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pdd-851-managementul-principalelor-tipuri-de-risc-identificate-in-planul-national-de-management-al-riscurilor-la-dezastre-pnmrd-proiecte-noi-de-investitii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii-comunitati",
@@ -13073,8 +13303,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii-comunitati/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/am-41e-consolidarea-solidaritatii-si-a-cooperarii-cu-tarile-terte-afectate-de-fluxurile-migratorii",
@@ -13115,8 +13345,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/am-41e-consolidarea-solidaritatii-si-a-cooperarii-cu-tarile-terte-afectate-de-fluxurile-migratorii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12621",
@@ -13154,7 +13384,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12621",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13194,7 +13424,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-47",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13232,7 +13462,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13271,7 +13501,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-42",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13309,7 +13539,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13349,7 +13579,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-11",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13387,7 +13617,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-06",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13426,7 +13656,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13464,7 +13694,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13502,7 +13732,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-49",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13541,7 +13771,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-06",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13580,7 +13810,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-16",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13619,7 +13849,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13657,7 +13887,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-17",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13696,7 +13926,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-22",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13736,7 +13966,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13776,7 +14006,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-09",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13816,7 +14046,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-04",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13856,7 +14086,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13895,7 +14125,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13934,7 +14164,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-07",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -13972,7 +14202,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14011,7 +14241,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-62",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14050,7 +14280,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-61",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14088,7 +14318,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14126,7 +14356,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14164,7 +14394,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-digital-emerging-52-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14204,7 +14434,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-mat-prod-32-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14269,8 +14499,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-de-accesare-a-finantarii-pentru-imbunatatirea-sistemului-de-raspuns-la-risc/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-01-two-stage",
@@ -14309,7 +14539,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-01-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14349,7 +14579,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-14-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14388,7 +14618,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14427,7 +14657,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-care-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14467,7 +14697,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14506,7 +14736,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14545,7 +14775,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14583,7 +14813,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14622,7 +14852,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14662,7 +14892,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14701,7 +14931,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14739,7 +14969,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14778,7 +15008,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-15",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14816,7 +15046,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-06",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14855,7 +15085,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-08",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14893,7 +15123,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-ind-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14932,7 +15162,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -14972,7 +15202,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15011,7 +15241,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-02",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15049,7 +15279,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-10",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15088,7 +15318,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-05",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15128,7 +15358,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-missclima-03",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15166,7 +15396,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-07",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15205,7 +15435,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-ind-02-two-stage",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15244,7 +15474,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12447",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15307,8 +15537,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-specifice-pentru-introducerea-in-mysmis2021-a-fiselor-de-proiecte-selectate-de-grupurile-de-actiune-locala-etapa-a-iii-a-a-mecanismului-dlrc/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/jtm-2026-pslf-framework-loans",
@@ -15345,7 +15575,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/jtm-2026-pslf-framework-loans",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15383,7 +15613,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/jtm-2026-pslf-standalone-projects",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15422,7 +15652,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11674",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15460,7 +15690,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11702",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15500,7 +15730,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11268",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15568,8 +15798,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-1-2-1-participarea-imm-si-organizatiilor-de-cdi-in-structuri-parteneriate-si-programe-de-colaborare/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-6-2-valorificarea-potentialului-turistic-in-zone-non-urbane",
@@ -15631,8 +15861,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-pentru-actiunea-6-2-valorificarea-potentialului-turistic-in-zone-non-urbane/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apel-regional-1-1-dezvoltare-integrata-in-zonele-urbane-prin-regenerare-urbana-conservarea-patrimoniului-si-dezvoltarea-turismului-municipii-resedinta-de-judet-si-municipii",
@@ -15680,8 +15910,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apel-regional-1-1-dezvoltare-integrata-in-zonele-urbane-prin-regenerare-urbana-conservarea-patrimoniului-si-dezvoltarea-turismului-municipii-resedinta-de-judet-si-municipii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11265",
@@ -15719,7 +15949,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11265",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15757,7 +15987,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11145",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15795,7 +16025,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11143",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -15831,8 +16061,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/asistenta-tehnica-pap-2021-2027/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-apeluri-pentru-depunerea-in-mysmis-a-cererilor-de-finantare-pentru-operatiunile-selectate-de-grupul-de-actiune-locala-pentru-mediul-rural-sau-pentru-orasele-si-municipii",
@@ -15908,8 +16138,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-apeluri-pentru-depunerea-in-mysmis-a-cererilor-de-finantare-pentru-operatiunile-selectate-de-grupul-de-actiune-locala-pentru-mediul-rural-sau-pentru-orasele-si-municipii/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apelul-de-proiecte-pr-bi-pr-bi-p8-2025-asistenta-tehnica-apel-2-2025-aferent-codurilor-de-interventie-179-181-182",
@@ -15955,8 +16185,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apelul-de-proiecte-pr-bi-pr-bi-p8-2025-asistenta-tehnica-apel-2-2025-aferent-codurilor-de-interventie-179-181-182/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apelul-de-proiecte-pr-bi-pr-bi-p8-2025-asistenta-tehnica-apel-1-2025-aferent-codului-de-interventie-180",
@@ -15995,8 +16225,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apelul-de-proiecte-pr-bi-pr-bi-p8-2025-asistenta-tehnica-apel-1-2025-aferent-codului-de-interventie-180/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/programul-national-de-investitii-in-infrastructura-unitatilor-spitalicesti-apel-tip-c-2",
@@ -16046,8 +16276,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/programul-national-de-investitii-in-infrastructura-unitatilor-spitalicesti-apel-tip-c-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10941",
@@ -16085,7 +16315,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10941",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   },
   {
@@ -16143,8 +16373,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-638-prsm_p2-op2-promovarea-eficientei-energetice-si-reducerea-emisiilor-de-gaze-cu-efect-de-sera-prin-investitii-in-cladiri-publice-facilitatea-elena/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prv-8-2-asistenta-tehnica-apel-2",
@@ -16190,8 +16420,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prv-8-2-asistenta-tehnica-apel-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-6-1-bc-scoli-si-licee",
@@ -16248,8 +16478,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-6-1-bc-scoli-si-licee/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-de-accesare-a-finantarii-pentru-proiecte-noi-in-sectorul-deseurilor",
@@ -16307,8 +16537,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-conditii-de-accesare-a-finantarii-pentru-proiecte-noi-in-sectorul-deseurilor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-centru-apel-ii-p9-asistenta-tehnica-din-cadrul-programului-regiunea-centru",
@@ -16353,8 +16583,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-centru-apel-ii-p9-asistenta-tehnica-din-cadrul-programului-regiunea-centru/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apel-dedicat-consolidarii-capacitatii-directiei-generale-tranzitie-justa-si-competitivitate-economica-din-cadrul-mipe",
@@ -16390,8 +16620,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apel-dedicat-consolidarii-capacitatii-directiei-generale-tranzitie-justa-si-competitivitate-economica-din-cadrul-mipe/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ptj-p7-amptj-ghidul-solicitantului-asistenta-tehnica",
@@ -16438,8 +16668,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ptj-p7-amptj-ghidul-solicitantului-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-privind-acordarea-de-granturi-in-industria-prelucratoare-elaborat-in-baza-hotararii-guvernului-nr-702-2024",
@@ -16487,8 +16717,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-privind-acordarea-de-granturi-in-industria-prelucratoare-elaborat-in-baza-hotararii-guvernului-nr-702-2024/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prsm-414-prsm_p3-op2-rso2-8-prsm_a26-sprijin-acordat-municipiilor-resedinta-de-judet-inclusiv-zonelor-urbane-functionale-ale-acestora-din-regiunea-sud-muntenia-pentru-investitii-in-operatiuni-de",
@@ -16539,8 +16769,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-414-prsm_p3-op2-rso2-8-prsm_a26-sprijin-acordat-municipiilor-resedinta-de-judet-inclusiv-zonelor-urbane-functionale-ale-acestora-din-regiunea-sud-muntenia-pentru-investitii-in-operatiuni-de/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prsm-385-prsm_p6-op5-rso5-1-prsm_a32-sprijin-acordat-municipiilor-resedinta-de-judet-inclusiv-zonelor-urbane-functionale-ale-acestora-din-regiunea-sud-muntenia-pentru-investitii-in-operatiuni-de",
@@ -16589,8 +16819,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-385-prsm_p6-op5-rso5-1-prsm_a32-sprijin-acordat-municipiilor-resedinta-de-judet-inclusiv-zonelor-urbane-functionale-ale-acestora-din-regiunea-sud-muntenia-pentru-investitii-in-operatiuni-de/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/furnizarea-de-masuri-active-in-pachete-de-servicii-integrate",
@@ -16654,8 +16884,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/furnizarea-de-masuri-active-in-pachete-de-servicii-integrate/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-scheme-nationale-de-stimulare-a-ocuparii-tinerilor",
@@ -16704,8 +16934,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-scheme-nationale-de-stimulare-a-ocuparii-tinerilor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apel-1-ghidul-solicitantului-asistenta-tehnica",
@@ -16751,8 +16981,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apel-1-ghidul-solicitantului-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/asistenta-tehnica",
@@ -16793,8 +17023,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-1-6-operatiunea-a-1-cresterea-competitivitatii-microintreprinderilor",
@@ -16842,8 +17072,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-1-6-operatiunea-a-1-cresterea-competitivitatii-microintreprinderilor/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-schema-de-ajutor-de-minimis-pentru-investitiile-in-infrastructura-de-reincarcare-pentru-vehicule-electrice-statii-puncte-de-reincarcare-electrica",
@@ -16895,8 +17125,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-schema-de-ajutor-de-minimis-pentru-investitiile-in-infrastructura-de-reincarcare-pentru-vehicule-electrice-statii-puncte-de-reincarcare-electrica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/conditii-de-accesare-a-finantarii-pentru-proiectele-noi-de-apa-si-apa-uzata",
@@ -16953,8 +17183,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/conditii-de-accesare-a-finantarii-pentru-proiectele-noi-de-apa-si-apa-uzata/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-minimis-pentru-activitati-de-cercetare-dezvoltare-si-inovare-prin-prioritatea-1-sustinerea-si-promovarea-unui-sistem-de-cdi-atractiv-si-competitiv-in-ro",
@@ -17005,8 +17235,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/schema-de-ajutor-de-minimis-pentru-activitati-de-cercetare-dezvoltare-si-inovare-prin-prioritatea-1-sustinerea-si-promovarea-unui-sistem-de-cdi-atractiv-si-competitiv-in-ro/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pr-nord-vest-lanseaza-apelul-132-a-2-sprijinirea-dezvoltarii-unor-investitii-initiale-ale-unor-imm-uri-in-cadrul-parcurilor-de-specializare-inteligenta",
@@ -17051,8 +17281,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-nord-vest-lanseaza-apelul-132-a-2-sprijinirea-dezvoltarii-unor-investitii-initiale-ale-unor-imm-uri-in-cadrul-parcurilor-de-specializare-inteligenta/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ministerul-energiei-sprijinirea-investitiilor-pentru-modernizarea-reabilitarea-retelei-inteligente-de-termoficare-program-cheie-5",
@@ -17096,8 +17326,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ministerul-energiei-sprijinirea-investitiilor-pentru-modernizarea-reabilitarea-retelei-inteligente-de-termoficare-program-cheie-5/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/proiecte-eureka-2024",
@@ -17142,8 +17372,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/proiecte-eureka-2024/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/prsm-149-prsm_p4-op3-rso3-2-prsm_a29-dezvoltarea-si-cresterea-unei-mobilitati-nationale-regionale-si-locale-durabile-inteligente-si-intermodale-prin-investitii-in-reabilitarea-modernizarea-exti-2",
@@ -17180,8 +17410,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/prsm-149-prsm_p4-op3-rso3-2-prsm_a29-dezvoltarea-si-cresterea-unei-mobilitati-nationale-regionale-si-locale-durabile-inteligente-si-intermodale-prin-investitii-in-reabilitarea-modernizarea-exti-2/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-privind-acordarea-ajutorului-de-stat-pentru-reducerea-accizei-la-motorina-utilizata-in-agricultura",
@@ -17233,8 +17463,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-privind-acordarea-ajutorului-de-stat-pentru-reducerea-accizei-la-motorina-utilizata-in-agricultura/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-finantarea-proiectelor-care-vizeaza-sinergii-cu-actiunile-orizont-europa-si-alte-programe-europene",
@@ -17286,8 +17516,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-finantarea-proiectelor-care-vizeaza-sinergii-cu-actiunile-orizont-europa-si-alte-programe-europene/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/pt-115-pt_p6-op2-rso2-8-pt_a20-trenul-metropolitan-bucuresti-fc",
@@ -17331,8 +17561,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/pt-115-pt_p6-op2-rso2-8-pt_a20-trenul-metropolitan-bucuresti-fc/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/programul-national-de-constructii-de-interes-public-sau-social",
@@ -17382,8 +17612,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/programul-national-de-constructii-de-interes-public-sau-social/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-aferent-apelului-asistenta-tehnica",
@@ -17434,8 +17664,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-aferent-apelului-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/poids-ghidul-solicitantului-aferent-apelului-asistenta-tehnica",
@@ -17486,8 +17716,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/poids-ghidul-solicitantului-aferent-apelului-asistenta-tehnica/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://oportunitati-ue.gov.ro/apel/apia-ghid-privind-interventiile-aferente-sectorului-apicol-2023",
@@ -17537,8 +17767,8 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/apia-ghid-privind-interventiile-aferente-sectorului-apicol-2023/",
    "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
-   "verifiedAt": "2026-12-16T09:41:42+02:00"
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
+   "verifiedAt": "2026-12-17T10:24:22+02:00"
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2022-eche-cert-fp",
@@ -17576,7 +17806,7 @@
    "maxGrantPerProject": null,
    "officialUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2022-eche-cert-fp",
    "source": "ec.europa.eu (via oportunitati-ue.gov.ro)",
-   "fetchedAt": "2026-12-16T09:41:42+02:00",
+   "fetchedAt": "2026-12-17T10:24:22+02:00",
    "verifiedAt": null
   }
  ]
