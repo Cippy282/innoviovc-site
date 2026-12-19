@@ -3,7 +3,7 @@
  "updated": "2026-12-17T14:42:17+02:00",
  "fetchedAt": "2026-12-17T14:42:17+02:00",
  "source": "https://oportunitati-ue.gov.ro/apeluri/?_sfm_status=activ&sf_paged=1",
- "count": 414,
+ "count": 411,
  "withoutDeadline": 5,
  "conflicts": 0,
  "note": "Eligibilitatea nu este dedusă; condițiile oficiale sunt în ghidul fiecărui apel. Bugetul este bugetul total al apelului, nu finanțarea maximă per proiect.",
@@ -9159,53 +9159,6 @@
    "verifiedAt": null
   },
   {
-   "id": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-p1-rso1-1-1-4-ghidul-solicitantului-pentru-dezvoltarea-inovativa-a-clusterelor-apel-1",
-   "code": null,
-   "title": "PR/NE/2026/P1/RSO1.1/1/4 Ghidul Solicitantului pentru Dezvoltarea inovativă a clusterelor (Apel 1)",
-   "program": "Programe Regionale",
-   "programDetail": "Programe Regionale",
-   "callType": "Competitiv",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Asociații și organizații"
-   ],
-   "beneficiaryTypes": [
-    "ong"
-   ],
-   "domains": [
-    "Cercetare, dezvoltare, inovare"
-   ],
-   "zones": [
-    "Regiunea Nord-Est"
-   ],
-   "regions": [
-    "ne"
-   ],
-   "categories": [
-    "imm",
-    "social"
-   ],
-   "openingDateRaw": "23 septembrie 2026",
-   "openingDate": "2026-09-23T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "18 decembrie 2026 13:00",
-   "deadline": "2026-12-18T13:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "2.350.000 EUR",
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/pr-ne-2026-p1-rso1-1-1-4-ghidul-solicitantului-pentru-dezvoltarea-inovativa-a-clusterelor-apel-1/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-17T14:42:17+02:00",
-   "verifiedAt": "2026-12-17T14:42:17+02:00"
-  },
-  {
    "id": "https://oportunitati-ue.gov.ro/apel/prc-1218-prc_p1-op1-interventia-1-5-1-incubatoare-si-acceleratoare-de-afaceri-apel-2",
    "code": "PRC/1218/PRC_P1/OP1",
    "title": "PRC/1218/PRC_P1/OP1 – Intervenția 1.5.1: Incubatoare si acceleratoare de afaceri- APEL 2",
@@ -11242,54 +11195,6 @@
    "budgetCallNational": null,
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-digitalizarea-imm-urilor-a-intreprinderilor-cu-capitalizare-medie-si-a-institutiilor-administratiei-publice-realizata-prin-hub-uri-de-inovare-digitala-europene-edih-cu-marca/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-17T14:42:17+02:00",
-   "verifiedAt": "2026-12-17T14:42:17+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/cresterea-capacitatii-de-coordonare-a-activitatii-in-domeniul-transplantului-prin-dezvoltarea-de-instrumente-de-lucru-si-prin-derularea-campaniilor-de-promovare-informare-constientizare-privind-import",
-   "code": null,
-   "title": "Creșterea capacității de coordonare a activității în domeniul transplantului prin dezvoltarea de instrumente de lucru și prin derularea campaniilor de promovare/informare/conștientizare privind importanța donării",
-   "program": "Programul Sănătate",
-   "programDetail": "Programul Sănătate",
-   "callType": "Competitiv - Termen limitat de depunere",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Autoritate publică locală"
-   ],
-   "beneficiaryTypes": [
-    "public"
-   ],
-   "domains": [
-    "Sănătate"
-   ],
-   "zones": [
-    "Acoperire Națională"
-   ],
-   "regions": [
-    "national"
-   ],
-   "categories": [
-    "educatie",
-    "public",
-    "sanatate"
-   ],
-   "openingDateRaw": "30 aprilie 2026",
-   "openingDate": "2026-04-30T23:59+03:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "18 decembrie 2026 17:00",
-   "deadline": "2026-12-18T17:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "4.000.000 EUR",
-   "budgetCallNational": null,
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/cresterea-capacitatii-de-coordonare-a-activitatii-in-domeniul-transplantului-prin-dezvoltarea-de-instrumente-de-lucru-si-prin-derularea-campaniilor-de-promovare-informare-constientizare-privind-import/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-17T14:42:17+02:00",
    "verifiedAt": "2026-12-17T14:42:17+02:00"
@@ -13356,48 +13261,6 @@
    "budgetCallNational": null,
    "maxGrantPerProject": null,
    "officialUrl": "https://oportunitati-ue.gov.ro/apel/ghidului-solicitantului-pentru-actiunea-energie-verde-accesibila-si-mobilitate-nepoluanta-componenta-dezvoltarea-surselor-de-energie-regenerabila-in-perspectiva-crearii-comunitati/",
-   "source": "oportunitati-ue.gov.ro",
-   "fetchedAt": "2026-12-17T14:42:17+02:00",
-   "verifiedAt": "2026-12-17T14:42:17+02:00"
-  },
-  {
-   "id": "https://oportunitati-ue.gov.ro/apel/am-41e-consolidarea-solidaritatii-si-a-cooperarii-cu-tarile-terte-afectate-de-fluxurile-migratorii",
-   "code": null,
-   "title": "AM 41E – Consolidarea solidarității și a cooperării cu țările terțe afectate de fluxurile migratorii",
-   "program": "Programul Național 2021-2027 Azil, Migrație și Integrare",
-   "programDetail": "Programul Național 2021-2027 Azil, Migrație și Integrare",
-   "callType": "Necompetitiv, cu depunere continuă, fără termen limită de depunere",
-   "status": "Activ",
-   "statusSource": "lista oportunitati-ue.gov.ro",
-   "verification": "Date confirmate din fișa oficială a apelului.",
-   "beneficiaries": [
-    "Autoritate publică centrală"
-   ],
-   "beneficiaryTypes": [
-    "public"
-   ],
-   "domains": [
-    "Afaceri Interne"
-   ],
-   "zones": [],
-   "regions": [],
-   "categories": [
-    "public"
-   ],
-   "openingDateRaw": "18 decembrie 2025",
-   "openingDate": "2025-12-18T23:59+02:00",
-   "openingPrecision": "zi",
-   "upcoming": false,
-   "deadlineRaw": "18 decembrie 2026 16:00",
-   "deadline": "2026-12-18T16:00+02:00",
-   "deadlinePrecision": "minut",
-   "deadlineSource": "pagina apelului",
-   "timezone": "Europe/Bucharest (ora afișată de portal)",
-   "conflictWith": [],
-   "budgetCallEU": "1.090.138 EUR",
-   "budgetCallNational": "1.850.000 RON",
-   "maxGrantPerProject": null,
-   "officialUrl": "https://oportunitati-ue.gov.ro/apel/am-41e-consolidarea-solidaritatii-si-a-cooperarii-cu-tarile-terte-afectate-de-fluxurile-migratorii/",
    "source": "oportunitati-ue.gov.ro",
    "fetchedAt": "2026-12-17T14:42:17+02:00",
    "verifiedAt": "2026-12-17T14:42:17+02:00"
